@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T17:44:09+00:00",
+  "generated": "2026-12-02T19:17:43+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
     {
@@ -91,6 +91,16 @@
       "time": "8am",
       "location": "",
       "recurring": true
+    },
+    {
+      "date": "2026-12-15",
+      "label": "December 15",
+      "month": "December 2026",
+      "weekday": "Tuesday",
+      "title": "1st Grade Ornament Swap",
+      "time": "5:30 pm",
+      "location": "Fellowship Hall",
+      "recurring": false
     },
     {
       "date": "2026-12-16",
@@ -642,7 +652,14 @@
             "day": 15,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "1st Grade Ornament Swap",
+                "time": "5:30 pm",
+                "location": "Fellowship Hall",
+                "recurring": false
+              }
+            ]
           },
           {
             "date": "2026-12-16",
@@ -816,7 +833,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2026-12-1b83a1e5.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2026-12-4bd90b74.pdf"
     },
     {
       "month": "2027-01",
