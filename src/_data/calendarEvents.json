@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T06:10:08+00:00",
+  "generated": "2026-12-02T17:10:04+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
     {
@@ -80,6 +80,16 @@
       "title": "WM Book Club- \"Tap Code\"",
       "time": "5 pm",
       "location": "",
+      "recurring": false
+    },
+    {
+      "date": "2026-12-12",
+      "label": "December 12",
+      "month": "December 2026",
+      "weekday": "Saturday",
+      "title": "Women's Book Club",
+      "time": "5 pm",
+      "location": "Youth House",
       "recurring": false
     },
     {
@@ -612,7 +622,14 @@
             "day": 12,
             "weekday": "Sat",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Women's Book Club",
+                "time": "5 pm",
+                "location": "Youth House",
+                "recurring": false
+              }
+            ]
           }
         ],
         [
@@ -816,7 +833,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2026-12-1b83a1e5.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2026-12-12c772de.pdf"
     },
     {
       "month": "2027-01",
