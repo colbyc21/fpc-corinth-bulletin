@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-27T13:42:49+00:00",
+  "generated": "2026-12-03T17:00:42+00:00",
   "hymnal": "The Hymnal for Worship & Celebration",
   "hymnary_hymnal_url": "https://hymnary.org/hymnal/HWC1986",
-  "services": 44,
+  "services": 45,
   "since": "2026-01-25",
-  "through": "2026-11-29",
+  "through": "2026-12-06",
   "since_label": "January 25, 2026",
-  "through_label": "November 29, 2026",
+  "through_label": "December 6, 2026",
   "hymns": [
     {
       "number": "1",
@@ -605,6 +605,75 @@
         }
       ],
       "url": "https://hymnary.org/hymn/HWC1986/124"
+    },
+    {
+      "number": "128",
+      "title": "It came upon the midnight clear",
+      "as_printed": [
+        "It Came Upon the Midnight Clear (vv. 1, 4)"
+      ],
+      "tune": "CAROL",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-06",
+      "last": "2026-12-06",
+      "last_label": "December 6, 2026",
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "label": "December 6, 2026",
+          "slot": "Hymn",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/128"
+    },
+    {
+      "number": "131",
+      "title": "Angels, from the realms of glory",
+      "as_printed": [
+        "Angels, from the Realms of Glory"
+      ],
+      "tune": "REGENT SQUARE",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-06",
+      "last": "2026-12-06",
+      "last_label": "December 6, 2026",
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "label": "December 6, 2026",
+          "slot": "The Hymn",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/131"
+    },
+    {
+      "number": "133",
+      "title": "Hark! the herald angels sing",
+      "as_printed": [
+        "Hark! The Herald Angels Sing"
+      ],
+      "tune": "MENDELSSOHN",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-06",
+      "last": "2026-12-06",
+      "last_label": "December 6, 2026",
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "label": "December 6, 2026",
+          "slot": "Congregational Response",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/133"
     },
     {
       "number": "145",

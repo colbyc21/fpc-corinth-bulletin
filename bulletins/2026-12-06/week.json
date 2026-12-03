@@ -1,0 +1,592 @@
+{
+  "date": "2026-12-06",
+  "liturgical_day": "Second Sunday of Advent",
+  "subtitle_override": null,
+  "special": {
+    "communion": false,
+    "canvass": false
+  },
+  "pew_bible_page": 791,
+  "welcome_variant": "regular",
+  "flowers": {
+    "given": "to the glory of God.",
+    "message": null,
+    "quote": null,
+    "reference": null,
+    "closing": null,
+    "signed": "Debbie Madjlesi"
+  },
+  "announcements": [
+    {
+      "title": "Women’s Book Club",
+      "body": "Read along in “Tap Code” by Col. Carlyle “Smitty” Harris and Sara W. Berry, and join us to discuss this amazing book! Contact Jeannie Blackwelder at 662-665-1287 for more information."
+    },
+    {
+      "title": "Christmas Eve",
+      "body": "Christmas Eve Service at 4:30 p.m. on Thursday, December 24. Nursery is available for infants through 3 years."
+    }
+  ],
+  "serve": {
+    "assisting_elder": "Ken Williams",
+    "greeters": "Hack & Katherine Smith",
+    "ushers": "Alberto Albarracin, Ken Williams, Adam Kirk, Ben Long, & Andrew LeGoff",
+    "acolytes": "Cecil Sexton & Sally Grace McCullough",
+    "nursery": "Laura Kate Carmichiel, Jackie Capps, Morgan Williams, Katty Albarracin, Anna Erwin, Tara Mathis, & Jeannie Blackwelder",
+    "circle_of_prayer": "Malechi Doren & Jenny Biggers",
+    "childrens_church": "Robert & Sallie Kate Williams",
+    "av_engineer": "Russell Smith"
+  },
+  "staff": null,
+  "calendar": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        "Session Meeting, 5 p.m.",
+        "Family Gingerbread House Decorating, 4 p.m."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "items": [
+        "Kids Quest (Oct. 20 – May 12)",
+        "Youth House"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "items": [
+        "Women’s Book Club, “Tap Code,” 5 p.m."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "items": [
+        "Deacons’ Meeting, 8 a.m."
+      ]
+    }
+  ],
+  "liturgy": {
+    "items": [
+      {
+        "id": "gathering",
+        "type": "section",
+        "title": "Gathering",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "piano-prelude",
+        "type": "plain",
+        "title": "The Piano Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "greetings",
+        "type": "plain",
+        "title": "Greetings & Announcements",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "advent-candle",
+        "type": "speaker",
+        "title": "The Lighting of the Advent Candle",
+        "ref": "Luke 2:13–14",
+        "name": "Ken & Jeana Nunley, Wells, Bailey",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "prelude",
+        "type": "music",
+        "title": "The Prelude",
+        "piece": "Ring the Bells on Christmas Day",
+        "credit": "The Jo Anderson Handbell Choir",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "call-to-worship",
+        "type": "responsive",
+        "title": "Call to Worship",
+        "star": true,
+        "ref": "Isaiah 9:2, 6–7",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "The people who walked in darkness have seen a great light; those who dwelt in a land of deep darkness, on them has light shone."
+          },
+          {
+            "who": "All",
+            "text": "For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace."
+          },
+          {
+            "who": "Leader",
+            "text": "Of the increase of his government and of peace there will be no end, on the throne of David and over his kingdom, to establish it and to uphold it with justice and with righteousness from this time forth and forevermore."
+          },
+          {
+            "who": "All",
+            "text": "The zeal of the Lord of hosts will do this."
+          },
+          {
+            "who": "Leader",
+            "text": "Let us worship the Lord."
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn1",
+        "type": "hymn",
+        "title": "The Hymn",
+        "star": true,
+        "number": 131,
+        "piece": "Angels, from the Realms of Glory",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "invocation",
+        "type": "corporate",
+        "title": "Prayer of Invocation & The Lord’s Prayer",
+        "star": true,
+        "text": "Our Father, who art in heaven, hallowed be thy Name. Thy Kingdom come, thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we forgive our debtors. Lead us not into temptation, but deliver us from evil. For thine is the kingdom, the power, and the glory, forever. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "gospel",
+        "type": "scripture",
+        "title": "The Gospel Reading",
+        "star": true,
+        "ref": "Matthew 2:1–15",
+        "text": "After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east came to Jerusalem and asked, “Where is the one who has been born king of the Jews? We saw his star when it rose and have come to worship him.” When King Herod heard this he was disturbed, and all Jerusalem with him. When he had called together all the people’s chief priests and teachers of the law, he asked them where the Messiah was to be born. “In Bethlehem in Judea,” they replied, “for this is what the prophet has written: “‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah; for out of you will come a ruler who will shepherd my people Israel.’” Then Herod called the Magi secretly and found out from them the exact time the star had appeared. He sent them to Bethlehem and said, “Go and search carefully for the child. As soon as you find him, report to me, so that I too may go and worship him.” After they had heard the king, they went on their way, and the star they had seen when it rose went ahead of them until it stopped over the place where the child was. When they saw the star, they were overjoyed. On coming to the house, they saw the child with his mother Mary, and they bowed down and worshiped him. Then they opened their treasures and presented him with gifts of gold, frankincense and myrrh. And having been warned in a dream not to go back to Herod, they returned to their country by another route. When they had gone, an angel of the Lord appeared to Joseph in a dream. “Get up,” he said, “take the child and his mother and escape to Egypt. Stay there until I tell you, for Herod is going to search for the child to kill him.” So he got up, took the child and his mother during the night and left for Egypt, where he stayed until the death of Herod. And so was fulfilled what the Lord had said through the prophet: “Out of Egypt I called my son.”",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "hymn2",
+        "type": "hymn",
+        "title": "Congregational Response",
+        "star": true,
+        "number": 133,
+        "piece": "Hark! The Herald Angels Sing",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "confession",
+        "type": "corporate",
+        "title": "Corporate Prayer of Confession",
+        "text": "Heavenly Father, we confess that too often we allow fear to overshadow faith, discouragement to diminish our hope, and discontentment to rob us of the joy of trusting You. We become anxious in times of uncertainty and impatient when Your promises seem slow in coming. Forgive us for looking to the circumstances around us rather than resting in Your sovereign goodness and faithfulness. Thank You for sending Jesus, our promised Messiah and Prince of Peace. Forgive us for seeking peace in the things of this world rather than finding our rest in Him. Renew our hearts, strengthen our faith, and teach us to wait with hope and confidence in Your promises.",
+        "silent_confession": true,
+        "star": false,
+        "sub": false,
+        "lines": []
+      },
+      {
+        "id": "assurance",
+        "type": "scripture",
+        "title": "Assurance of Divine Pardon",
+        "ref": "Isaiah 9:6",
+        "text": "“For to us a child is born, to us a son is given...and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.”",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "gloria-patri",
+        "type": "corporate",
+        "title": "Gloria Patri",
+        "star": true,
+        "text": "Glory be to the Father, and to the Son: and to the Holy Ghost; As it was in the beginning, is now, and ever shall be: world without end. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "creed",
+        "type": "corporate",
+        "title": "Profession of Faith",
+        "star": true,
+        "ref": "The Apostles’ Creed",
+        "text": "I believe in God, the Father almighty, Maker of heaven and earth, and in Jesus Christ, his only Son, our Lord, who was conceived by the Holy Ghost, born of the Virgin Mary, suffered under Pontius Pilate, was crucified, dead and buried; he descended into hell; the third day he rose again from the dead; he ascended into heaven, and sitteth on the right hand of God the Father Almighty; from thence he shall come to judge the quick and the dead. I believe in the Holy Ghost, the holy catholic* Church, the communion of saints, the forgiveness of sins, the resurrection of the body, and the life everlasting. Amen.",
+        "creed_note": "*that is, the true Christian church of all times and all places",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "word",
+        "type": "section",
+        "title": "Word",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "missionary",
+        "type": "speaker",
+        "title": "Monthly Missionary Focus",
+        "name": "Laurin Porter",
+        "role": "Missions Committee Member",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "tithes",
+        "type": "plain",
+        "title": "The Giving of Tithes and Offerings",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "anthem",
+        "type": "music",
+        "title": "Choral Anthem",
+        "piece": "Waiting For A King",
+        "credit": "J. Paul Williams, Joseph Martin; Paige Frame, flute",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "doxology",
+        "type": "corporate",
+        "title": "The Doxology and Prayer of Dedication",
+        "star": true,
+        "text": "Praise God, from whom all blessings flow; Praise Him, all creatures here below; Praise Him above, ye heavenly host; Praise Father, Son, and Holy Ghost. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "children",
+        "type": "plain",
+        "title": "Children Dismissed to Children’s Church",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "reading",
+        "type": "reading",
+        "title": "Scripture Reading",
+        "ref": "Haggai 2:1–9",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "response",
+        "type": "responsive",
+        "title": "Scripture Response",
+        "ref": "Isaiah 40:6b, 8",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "All flesh is grass, and all its beauty is like the flower of the field;"
+          },
+          {
+            "who": "All",
+            "text": "The grass withers, the flower fades, but the Word of our God will stand forever. Amen."
+          }
+        ],
+        "star": false,
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "sermon",
+        "type": "sermon",
+        "title": "Sermon",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "commitment",
+        "type": "plain",
+        "title": "Prayer of Commitment",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sending",
+        "type": "section",
+        "title": "Sending",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "hymn3",
+        "type": "hymn",
+        "title": "Hymn",
+        "star": true,
+        "number": 128,
+        "piece": "It Came Upon the Midnight Clear (vv. 1, 4)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "benediction",
+        "type": "plain",
+        "title": "Benediction",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "choral-benediction",
+        "type": "music",
+        "title": "Choral Benediction",
+        "star": true,
+        "piece": "Amen, Joy to the World, Amen",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "postlude",
+        "type": "plain",
+        "title": "Postlude",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      }
+    ],
+    "notes": [
+      {
+        "for": "advent-candle",
+        "label": "The Advent Wreath",
+        "text": "As we light the Advent candles, we remember God’s covenant faithfulness. Just as Israel watched in darkness for the promised Messiah, the Church today watches in hope for Christ’s return. The growing light reminds us that Jesus Christ, the Light of the World, has come to dispel the darkness of sin and will come again to make all things new."
+      },
+      {
+        "for": "hymn1",
+        "label": "Angels, from the Realms of Glory",
+        "text": "Written by Scottish hymnwriter James Montgomery on Christmas Eve 1816, this beautiful hymn calls all of creation—from heavenly hosts to watching saints—to worship Christ. Its final stanza lifts our eyes in Advent hope, anticipating the day our incarnate Lord returns in glory."
+      },
+      {
+        "for": "assurance",
+        "label": "Assurance of Pardon",
+        "text": "After confessing our sins, we hear God’s promise of forgiveness, reminding us that the good news of Jesus Christ meets our confession with grace. We are reminded that true repentance is always answered by God’s faithful forgiveness, and Christ’s saving work is greater than our sin."
+      },
+      {
+        "for": "missionary",
+        "label": "FPC Missions",
+        "text": "FPC currently provides prayer and financial support to over 50 international and domestic missionaries, along with 2 international ministry organizations and 6 local ministries. We want to introduce the congregation to several of these missionaries every month, so you can get to know them and pray specifically for them."
+      },
+      {
+        "for": "children",
+        "label": "Children’s Church",
+        "text": "Children ages 4 up to 4th grade are invited to come forward and exit out the side door for Children’s Church. Following the worship service, they may be picked up in the Fellowship Hall."
+      }
+    ],
+    "intro": null
+  },
+  "sermon": {
+    "title": "Greater Glory: The True Peace",
+    "scripture": "Haggai 2:1–9",
+    "preacher": "Rev. Waring Porter",
+    "intro": [
+      "We are kicking off the Advent season today with a series that’s going to take us through the OT prophecy of a guy named Haggai. Our sermon series for Advent is called “Greater Glory” and will invite us to pause and consider this period of time when we are waiting for Jesus to return and establish his glory in the new Jerusalem.",
+      "This series will take us through the book of Haggai and highlight four promises that God makes to God’s covenant people, promises that are ultimately found and fulfilled in the arrival of Jesus. Jesus, the “Treasure of All Nations” (Haggai 2:7), comes to show the world a greater vision for our lives, and God’s Spirit guides our hearts and hands to wait with purpose and work with hope.",
+      "Advent is about more than remembering that Jesus came into the world. It’s about remembering that our deepest hope is found in the God who comes to dwell with His people. The people in Haggai’s day needed more than a building project. They needed the presence of God. So do we!"
+    ],
+    "points": [
+      {
+        "heading": "I. Looking for Peace in the Wrong Places",
+        "ref": "vv. 1–3"
+      },
+      {
+        "heading": "II. The Foundation of True Peace",
+        "ref": "vv. 4–5"
+      },
+      {
+        "heading": "III. The Greater Glory and a Lasting Peace",
+        "ref": "vv. 6–9"
+      }
+    ],
+    "missing": false,
+    "notes_lines_per_point": 3,
+    "blank_lines": 18
+  },
+  "inserts": [],
+  "layout": {
+    "pages": {
+      "p3": [
+        "gathering",
+        "piano-prelude",
+        "greetings",
+        "advent-candle",
+        "prelude",
+        "call-to-worship",
+        "hymn1"
+      ],
+      "p4": [
+        "invocation",
+        "gospel",
+        "hymn2"
+      ],
+      "p5": [
+        "confession",
+        "assurance",
+        "gloria-patri",
+        "creed",
+        "word",
+        "missionary",
+        "tithes",
+        "anthem"
+      ],
+      "p6": [
+        "doxology",
+        "children",
+        "reading",
+        "response",
+        "sermon",
+        "commitment",
+        "sending",
+        "hymn3",
+        "benediction",
+        "choral-benediction",
+        "postlude"
+      ]
+    },
+    "page_style": {
+      "p5": {
+        "row_gap": "0.01in"
+      }
+    },
+    "announcement_columns": null,
+    "notes": [
+      {
+        "notes": [
+          "advent-candle"
+        ],
+        "at": "advent-candle",
+        "span": 2,
+        "align": "start"
+      },
+      {
+        "notes": [
+          "hymn1"
+        ],
+        "at": "call-to-worship",
+        "span": 2,
+        "align": "end"
+      },
+      {
+        "notes": [
+          "assurance"
+        ],
+        "at": "assurance",
+        "span": 2,
+        "align": "start"
+      },
+      {
+        "notes": [
+          "missionary"
+        ],
+        "at": "missionary",
+        "span": 3,
+        "align": "start"
+      },
+      {
+        "notes": [
+          "children"
+        ],
+        "at": "doxology",
+        "span": 2,
+        "align": "end"
+      }
+    ],
+    "overrides": []
+  },
+  "copyedit": {
+    "changes": [],
+    "flags": [
+      {
+        "where": "advent-candle",
+        "message": "New item: Advent candle lighting with readers “Ken & Jeana Nunley, Wells, Bailey” and Luke 2:13–14 (verse text not supplied; reference placed in ref). Advent Wreath margin note attached here."
+      },
+      {
+        "where": "prelude",
+        "message": "No Choral Introit this week; the handbell piece “Ring the Bells on Christmas Day” (The Jo Anderson Handbell Choir) was placed on The Prelude."
+      },
+      {
+        "where": "creed",
+        "message": "Document says “The Apostle Creed”; printed as “The Apostles’ Creed”. Also fixed missing space in “Church,the”."
+      },
+      {
+        "where": "anthem",
+        "message": "“Paige Frame, flute” added to the anthem credit after the composers; confirm placement."
+      },
+      {
+        "where": "hymn3",
+        "message": "Hymn #128 is sung vv. 1, 4 only; verse note included in the piece title."
+      },
+      {
+        "where": "notes",
+        "message": "Margin note heading “Angels From the Realm of Glory” matched to hymn #131 “Angels, from the Realms of Glory”; label uses the hymn’s title."
+      },
+      {
+        "where": "pew_bible_page",
+        "message": "No Pew Bible page known for Haggai 2:1–9; page omitted."
+      },
+      {
+        "where": "announcements[0].body",
+        "message": "The Book Club announcement gives no meeting date, time, or place. The calendar lists Thursday, December 10, 5 p.m. Should these details be added to the announcement?"
+      },
+      {
+        "where": "serve",
+        "message": "Ken Williams is listed as both Assisting Elder and an usher. Please confirm both roles."
+      },
+      {
+        "where": "calendar[0].items",
+        "message": "The Gingerbread House Decorating (4 p.m.) is listed after the Session Meeting (5 p.m.). Keep this order or sort by time?"
+      },
+      {
+        "where": "calendar[1].items[0]",
+        "message": "Kids Quest carries a season range (Oct. 20 – May 12). October 20, 2026 is a Tuesday, while Kids Quest falls on a Wednesday. Please confirm the dates or drop the range."
+      },
+      {
+        "where": "announcements[1]",
+        "message": "The Christmas Eve announcement is for December 24, more than a week away. It is included; the office decides whether it runs this week."
+      }
+    ]
+  },
+  "welcome_custom": null
+}
