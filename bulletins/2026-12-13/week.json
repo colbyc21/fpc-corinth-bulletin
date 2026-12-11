@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-13",
+  "liturgical_day": "Third Sunday of Advent",
+  "subtitle_override": null,
+  "special": {
+    "communion": true,
+    "canvass": false
+  },
+  "pew_bible_page": null,
+  "welcome_variant": "regular",
+  "flowers": {
+    "given": "in memory of Sara & Leroy Worsham.",
+    "message": null,
+    "quote": null,
+    "reference": null,
+    "closing": null,
+    "signed": "Sally Worsham Sharlow"
+  },
+  "announcements": [],
+  "serve": {
+    "assisting_elder": "Cole Sanders",
+    "greeters": "Dave & Becky Shanklin",
+    "ushers": "Alberto Albarracin, Ken Williams, Adam Kirk, Colby Carmichiel, Andrew LeGoff",
+    "acolytes": "John Butler & Jack Windsor",
+    "nursery": "Deborah Kiddy, Courtney Monaghan, Laurin Porter, Maribel Albarran, Joshua & Brittany Bryant",
+    "circle_of_prayer": "Jason & Jennifer LeGoff",
+    "childrens_church": "Adam & Emory Kirk",
+    "av_engineer": "Russell Smith"
+  },
+  "staff": null,
+  "calendar": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        "Deacons’ Meeting, 8 a.m."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "items": [
+        "1st Grade Ornament Swap, 5:30 p.m."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "items": [
+        "Kids Quest",
+        "Youth House"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "items": [
+        "College Student Lunch, noon"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "items": [
+        "Youth House Bake Sale benefiting LH Toy Store, 9 a.m.",
+        "Youth House Senior Dinner, 6 p.m."
+      ]
+    }
+  ],
+  "liturgy": {
+    "items": [
+      {
+        "id": "gathering",
+        "type": "section",
+        "title": "Gathering",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "piano-prelude",
+        "type": "plain",
+        "title": "The Piano Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "greetings",
+        "type": "plain",
+        "title": "Greetings & Announcements",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "advent-candle",
+        "type": "reading",
+        "title": "The Lighting of the Advent Candle",
+        "ref": "Luke 2:8–12",
+        "name": "Griffin Carmichiel, Charlie Elliot, Michael Guare, Knox Sexton, Nyles Smith",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "introit",
+        "type": "music",
+        "title": "Choral Introit",
+        "piece": "Angels From the Realms of Glory",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "call-to-worship",
+        "type": "responsive",
+        "title": "Call to Worship",
+        "star": true,
+        "ref": "Psalm 98:1–4",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "Oh sing to the Lord a new song, for he has done marvelous things! His right hand and his holy arm have worked salvation for him."
+          },
+          {
+            "who": "All",
+            "text": "The Lord has made known his salvation; he has revealed his righteousness in the sight of the nations."
+          },
+          {
+            "who": "Leader",
+            "text": "He has remembered his steadfast love and faithfulness to the house of Israel."
+          },
+          {
+            "who": "All",
+            "text": "All the ends of the earth have seen the salvation of our God."
+          },
+          {
+            "who": "Leader",
+            "text": "Make a joyful noise to the Lord, all the earth; break forth into joyous song and sing praises!"
+          },
+          {
+            "who": "All",
+            "text": "Let us join our voices and worship the Lord."
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn1",
+        "type": "hymn",
+        "title": "The Hymn",
+        "star": true,
+        "number": 125,
+        "piece": "Joy to the World (vv. 1–2)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "invocation",
+        "type": "corporate",
+        "title": "Prayer of Invocation & The Lord’s Prayer",
+        "star": true,
+        "text": "Our Father, who art in heaven, hallowed be thy Name. Thy Kingdom come, thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we forgive our debtors. Lead us not into temptation, but deliver us from evil. For thine is the kingdom, the power, and the glory, forever. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "gospel",
+        "type": "scripture",
+        "title": "The Gospel Reading",
+        "star": true,
+        "ref": "Luke 1:67–79 (Zechariah’s Song)",
+        "text": "“Blessed be the Lord God of Israel, for he has visited and redeemed his people and has raised up a horn of salvation for us in the house of his servant David, as he spoke by the mouth of his holy prophets from of old, that we should be saved from our enemies and from the hand of all who hate us; to show the mercy promised to our fathers and to remember his holy covenant, the oath that he swore to our father Abraham, to grant us that we, being delivered from the hand of our enemies, might serve him without fear, in holiness and righteousness before him all our days. And you, child, will be called the prophet of the Most High; for you will go before the Lord to prepare his ways, to give knowledge of salvation to his people in the forgiveness of their sins, because of the tender mercy of our God, whereby the sunrise shall visit us from on high to give light to those who sit in darkness and in the shadow of death, to guide our feet into the way of peace.”",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "hymn2",
+        "type": "hymn",
+        "title": "Congregational Response",
+        "star": true,
+        "number": 125,
+        "piece": "Joy to the World (vv. 3–4)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "word",
+        "type": "section",
+        "title": "Word",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "tithes",
+        "type": "plain",
+        "title": "The Giving of Tithes and Offerings",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "offertory",
+        "type": "plain",
+        "title": "The Offertory",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "doxology",
+        "type": "corporate",
+        "title": "The Doxology and Prayer of Dedication",
+        "star": true,
+        "text": "Praise God, from whom all blessings flow; Praise Him, all creatures here below; Praise Him above, ye heavenly host; Praise Father, Son, and Holy Ghost. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "children",
+        "type": "plain",
+        "title": "Children Dismissed to Children’s Church",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "reading",
+        "type": "reading",
+        "title": "Scripture Reading",
+        "ref": "Haggai 2:10–19",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "response",
+        "type": "responsive",
+        "title": "Scripture Response",
+        "ref": "Isaiah 40:6b, 8",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "All flesh is grass, and all its beauty is like the flower of the field;"
+          },
+          {
+            "who": "All",
+            "text": "The grass withers, the flower fades, but the Word of our God will stand forever. Amen."
+          }
+        ],
+        "star": false,
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "sermon",
+        "type": "sermon",
+        "title": "Sermon",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "commitment",
+        "type": "plain",
+        "title": "Prayer of Commitment",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "anthem",
+        "type": "music",
+        "title": "Choral Anthem",
+        "piece": "In Remembrance",
+        "credit": "Dana Mengel",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "table",
+        "type": "section",
+        "title": "Table",
+        "scroll_only": true,
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sacrament",
+        "type": "plain",
+        "title": "The Sacrament of The Lord’s Supper",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "invitation",
+        "type": "plain",
+        "title": "Invitation to the Table",
+        "sub": true,
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "confession",
+        "type": "corporate",
+        "title": "Corporate Prayer of Confession",
+        "sub": true,
+        "text": "Almighty and gracious Father, we confess that too often we are content with the appearance of holiness rather than hearts truly devoted to You. We trust in our religious activity, our good intentions, and our own righteousness rather than resting in Your grace. Forgive us for thinking that we can make ourselves clean through our own efforts. We acknowledge that our sin runs deep and that only the blood of Jesus Christ can cleanse us and make us righteous before You. As we prepare to come to your Table, humble our hearts and turn our eyes to Christ, whose body was broken and whose blood was shed for our salvation. By Your Spirit, deepen our faith, renew our devotion, and make us holy from the inside out.",
+        "silent_confession": true,
+        "star": false,
+        "lines": []
+      },
+      {
+        "id": "assurance",
+        "type": "scripture",
+        "title": "Assurance of Divine Pardon",
+        "sub": true,
+        "ref": "Romans 8:3–4",
+        "text": "“For God has done what the law, weakened by the flesh, could not do. By sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh, in order that the righteous requirement of the law might be fulfilled in us, who walk not according to the flesh but according to the Spirit.”",
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "institution",
+        "type": "reading",
+        "title": "The Words of Institution",
+        "sub": true,
+        "ref": "1 Corinthians 11:23–29",
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "partaking",
+        "type": "plain",
+        "title": "Partaking of the Elements",
+        "sub": true,
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "thanksgiving",
+        "type": "plain",
+        "title": "Prayer of Thanksgiving",
+        "sub": true,
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sending",
+        "type": "section",
+        "title": "Sending",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "hymn3",
+        "type": "hymn",
+        "title": "Song of Response",
+        "star": true,
+        "piece": "All Glory Be to Christ",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "benediction",
+        "type": "plain",
+        "title": "Benediction",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "choral-benediction",
+        "type": "music",
+        "title": "Choral Benediction",
+        "star": true,
+        "piece": "Amen, Joy to the World, Amen",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "postlude",
+        "type": "plain",
+        "title": "Postlude",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      }
+    ],
+    "notes": [
+      {
+        "for": "advent-candle",
+        "label": "The Advent Wreath",
+        "text": "As we light the Advent candles, we remember God’s covenant faithfulness. Just as Israel watched in darkness for the promised Messiah, the Church today watches in hope for Christ’s return. The growing light reminds us that Jesus Christ, the Light of the World, has come to dispel the darkness of sin and will come again to make all things new."
+      },
+      {
+        "for": "invocation",
+        "label": "Invocation",
+        "text": "The word “invocation” suggests that the congregation calls upon God, yet this must not be misunderstood to mean that we bring God into our presence or that His nearness depends on our request. The Lord is already present with His people before our worship begins. To “invoke” is to call upon or earnestly seek. So, we lift our voices to God, asking Him to draw near and enable us to worship Him rightly for His character and mighty works."
+      },
+      {
+        "for": "gospel",
+        "label": "Zechariah’s Song",
+        "text": "After nine months of silence, Zechariah’s voice breaks forth not in complaint, but in pure, prophetic joy. As we light the third Advent candle, the candle of Joy, Zechariah reminds us why we rejoice: God has remembered His promises. Looking at his newborn son, John, Zechariah sees the forerunner who will prepare the way for the Messiah."
+      },
+      {
+        "for": "children",
+        "label": "Children’s Church",
+        "text": "Children ages 4 up to 4th grade are invited to come forward and exit out the side door for Children’s Church. Following the worship service, they may be picked up in the Fellowship Hall."
+      },
+      {
+        "for": "sacrament",
+        "label": "The Lord’s Supper",
+        "text": "The Lord’s Supper is a means of grace in which Christ spiritually nourishes believers, strengthening their faith as they partake of the bread and cup in union with Him. We reflect on how thankful we are for the work of Christ on our behalf, and we pray that his grace would work more powerfully in our lives to change us more into his likeness. The sacrament is a tangible, concrete gift where we can physically remember the goodness of the gospel story."
+      },
+      {
+        "for": "hymn3",
+        "label": "All Glory Be to Christ",
+        "text": "On this third Sunday of Advent, we rejoice that God turns our barren efforts into blessing. Just as Haggai pointed to a promised renewal, we have just received Christ, our Living Bread and cup of kindness, at His Table. We go out singing with joy, resting in His grace and awaiting the day He returns to make all things new."
+      }
+    ],
+    "intro": null
+  },
+  "sermon": {
+    "title": "Greater Glory: A Greater Joy",
+    "scripture": "Haggai 2:10–19",
+    "preacher": "Rev. Waring Porter",
+    "intro": [
+      "We spend a great deal of energy trying to create the perfect circumstances for joy. We want everything to be just right. We want the people we love to be happy. We want our lives to look good, feel good, and turn out the way we had hoped. But sometimes the very season when we sing the most about joy is the season when we are most aware of its absence.",
+      "For some, this time of year reminds us not of how wonderful life is, but of how different life is from what we had hoped it would be. But the joy of Advent & Christmas is not that everything in our lives is wonderful. The joy of Advent & Christmas is that God has done something wonderful in the midst of a world that is not. This morning, we are thinking about how we can experience a greater joy — Jesus brings true joy to the world not by ignoring our sinful reality but by entering it."
+    ],
+    "points": [
+      {
+        "heading": "I. Our Sin Makes Us Unclean",
+        "ref": "vv. 10–14"
+      },
+      {
+        "heading": "II. God’s Grace Meets Us in Our Brokenness",
+        "ref": "vv. 15–17"
+      },
+      {
+        "heading": "III. Jesus Brings a Greater Joy",
+        "ref": "vv. 18–19; Luke 1:67–79"
+      }
+    ],
+    "missing": false,
+    "notes_lines_per_point": 3,
+    "blank_lines": 18
+  },
+  "inserts": [],
+  "layout": {
+    "pages": {
+      "p3": [
+        "gathering",
+        "piano-prelude",
+        "greetings",
+        "advent-candle",
+        "introit",
+        "call-to-worship",
+        "hymn1"
+      ],
+      "p4": [
+        "invocation",
+        "gospel",
+        "hymn2"
+      ],
+      "p5": [
+        "word",
+        "tithes",
+        "offertory",
+        "doxology",
+        "children",
+        "reading",
+        "response",
+        "sermon",
+        "commitment",
+        "anthem"
+      ],
+      "p6": [
+        "table",
+        "sacrament",
+        "invitation",
+        "confession",
+        "assurance",
+        "institution",
+        "partaking",
+        "thanksgiving",
+        "sending",
+        "hymn3",
+        "benediction",
+        "choral-benediction",
+        "postlude"
+      ]
+    },
+    "page_style": {
+      "p4": {
+        "spread": false,
+        "row_gap": "3em"
+      }
+    },
+    "announcement_columns": null,
+    "notes": [
+      {
+        "notes": [
+          "sacrament"
+        ],
+        "at": "sacrament",
+        "span": 3,
+        "align": "start"
+      },
+      {
+        "notes": [
+          "hymn3"
+        ],
+        "at": "hymn3",
+        "span": 3,
+        "align": "start"
+      }
+    ],
+    "overrides": []
+  },
+  "copyedit": {
+    "changes": [
+      {
+        "where": "flowers.message",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder “None” means no message; field set to null."
+      },
+      {
+        "where": "flowers.quote",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder “None” means no quote; field set to null."
+      },
+      {
+        "where": "flowers.reference",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder “None” means no reference; field set to null."
+      },
+      {
+        "where": "flowers.closing",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder “None” means no closing; field set to null."
+      }
+    ],
+    "flags": [
+      {
+        "where": "advent-candle",
+        "message": "New item “The Lighting of the Advent Candle” (Luke 2:8–12) with five readers; classified as a reading with the names in `name`. The “Advent Wreath” margin note is attached to it. Check that it renders as intended."
+      },
+      {
+        "where": "advent-candle",
+        "message": "Check the spelling of “Griffin Carmichiel” (possibly “Carmichael”)."
+      },
+      {
+        "where": "hymn1 / hymn2",
+        "message": "“Joy to the World” #125 is split: vv. 1–2 for The Hymn and vv. 3–4 for the Congregational Response. The verse ranges are in `ref`; confirm the template shows them."
+      },
+      {
+        "where": "hymn3",
+        "message": "Song of Response “All Glory Be to Christ” has no hymn number in the document."
+      },
+      {
+        "where": "offertory",
+        "message": "“The Offertory” is a new item with no piece or performer given; it is entered as a plain item."
+      },
+      {
+        "where": "sermon",
+        "message": "The Sermon Notes end with a Resources line (Baldwin; Calvin; Matthew Henry; VanGemeren) that has no field and was not included."
+      },
+      {
+        "where": "pew_bible_page",
+        "message": "No Pew Bible page known for Haggai 2:10–19; page omitted."
+      },
+      {
+        "where": "announcements",
+        "message": "No announcements were submitted this week; confirm none are intended."
+      },
+      {
+        "where": "calendar[4].items[0]",
+        "message": "“LH Toy Store” is an abbreviation; confirm the full name if it should be spelled out."
+      }
+    ]
+  },
+  "welcome_custom": null
+}

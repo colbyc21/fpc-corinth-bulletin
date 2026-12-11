@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-03T17:00:42+00:00",
+  "generated": "2026-12-11T16:23:54+00:00",
   "hymnal": "The Hymnal for Worship & Celebration",
   "hymnary_hymnal_url": "https://hymnary.org/hymnal/HWC1986",
-  "services": 45,
+  "services": 46,
   "since": "2026-01-25",
-  "through": "2026-12-06",
+  "through": "2026-12-13",
   "since_label": "January 25, 2026",
-  "through_label": "December 6, 2026",
+  "through_label": "December 13, 2026",
   "hymns": [
     {
       "number": "1",
@@ -605,6 +605,29 @@
         }
       ],
       "url": "https://hymnary.org/hymn/HWC1986/124"
+    },
+    {
+      "number": "125",
+      "title": "Joy to the world! the Lord is come",
+      "as_printed": [
+        "Joy to the World (vv. 1–2)"
+      ],
+      "tune": "ANTIOCH",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-13",
+      "last": "2026-12-13",
+      "last_label": "December 13, 2026",
+      "dates": [
+        {
+          "date": "2026-12-13",
+          "label": "December 13, 2026",
+          "slot": "The Hymn / Congregational Response",
+          "verses": null,
+          "parts": 2
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/125"
     },
     {
       "number": "128",
