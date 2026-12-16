@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:20:40+00:00",
+  "generated": "2026-12-16T20:25:52+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
     {
@@ -133,32 +133,12 @@
       "recurring": false
     },
     {
-      "date": "2026-12-20",
-      "label": "December 20",
-      "month": "December 2026",
-      "weekday": "Sunday",
-      "title": "Youth House Bake Sale benefitting LH Toy Store",
-      "time": "9 am",
-      "location": "",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-20",
-      "label": "December 20",
-      "month": "December 2026",
-      "weekday": "Sunday",
-      "title": "YH Senior Dinner",
-      "time": "6 pm",
-      "location": "",
-      "recurring": false
-    },
-    {
       "date": "2026-12-24",
       "label": "December 24",
       "month": "December 2026",
       "weekday": "Thursday",
       "title": "Candle Light Service",
-      "time": "6 p.m.",
+      "time": "4:30 p.m.",
       "location": "Sanctuary",
       "recurring": false
     },
@@ -726,20 +706,7 @@
             "day": 20,
             "weekday": "Sun",
             "in_month": true,
-            "entries": [
-              {
-                "title": "Youth House Bake Sale benefitting LH Toy Store",
-                "time": "9 am",
-                "location": "",
-                "recurring": false
-              },
-              {
-                "title": "YH Senior Dinner",
-                "time": "6 pm",
-                "location": "",
-                "recurring": false
-              }
-            ]
+            "entries": []
           },
           {
             "date": "2026-12-21",
@@ -770,7 +737,7 @@
             "entries": [
               {
                 "title": "Candle Light Service",
-                "time": "6 p.m.",
+                "time": "4:30 p.m.",
                 "location": "Sanctuary",
                 "recurring": false
               },
@@ -849,7 +816,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2026-12-8d33ba1f.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2026-12-0d20ad16.pdf"
     },
     {
       "month": "2027-01",
