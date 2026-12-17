@@ -168,7 +168,8 @@ def default_pages(items: list[dict]) -> dict[str, list[str]]:
     p3_end = first_hymn + 1
     p4_end = min(p3_end + 2, len(ids))
     try:
-        reading = types.index("reading", p4_end)
+        # the sermon text's reading; other items can be typed "reading" too
+        reading = ids.index("reading") if "reading" in ids[p4_end:] else types.index("reading", p4_end)
     except ValueError:
         reading = min(p4_end + 9, len(ids))
     return {

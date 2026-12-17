@@ -9,7 +9,7 @@
 {%- elif it.type == "speaker" %}
         <p class="worship-heading">{{ star(it) }}{{ it.title }} <span class="worship-attr">{{ it.name }}{% if it.role %}, {{ it.role }}{% endif %}</span></p>
 {%- elif it.type == "reading" %}
-        <p class="worship-heading">{{ star(it) }}{{ it.title }} <span class="worship-attr">{{ it.ref }}{% if week.pew_bible_page %} &middot; Pew Bible, p. {{ week.pew_bible_page }}{% endif %}</span></p>
+        <p class="worship-heading">{{ star(it) }}{{ it.title }} <span class="worship-attr">{{ it.ref }}{% if week.pew_bible_page and it.id == "reading" %} &middot; Pew Bible, p. {{ week.pew_bible_page }}{% endif %}</span></p>
 {%- elif it.type == "sermon" %}
         <p class="worship-heading">{{ it.title }}: <span class="worship-attr">{{ sermon.title | q }} &middot; {{ sermon.preacher }}</span></p>
 {%- elif it.ref %}

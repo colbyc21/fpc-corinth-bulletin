@@ -22,7 +22,7 @@
 {%- elif it.type == "reading" %}
         <div class="split-line">
           <p class="{{ cls }}">{{ star(it) }}{{ it.title }}</p>
-          <span class="attr">{{ it.ref }}{% if week.pew_bible_page %} &middot; Pew Bible, p. {{ week.pew_bible_page }}{% endif %}</span>
+          <span class="attr">{{ it.ref }}{% if week.pew_bible_page and it.id == "reading" %} &middot; Pew Bible, p. {{ week.pew_bible_page }}{% endif %}</span>
         </div>
 {%- elif it.type == "sermon" %}
         <div class="split-line">

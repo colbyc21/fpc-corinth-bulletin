@@ -93,3 +93,14 @@ def test_pdf_pixels_match_committed_html_rendered_here(built):
     rows = pdfmod.compare_pdfs(golden_pdf, new_pdf, dpi=80)
     assert all(row["pixel_diff_pct"] <= 0.05 for row in rows), rows
     assert all(row["text_a_words"] == row["text_b_words"] for row in rows), rows
+
+
+def test_pew_bible_page_only_on_the_sermon_reading(store):
+    """Other items typed `reading` (Advent candle, Words of Institution) carry no page."""
+    week = weekmod.load_week("2026-12-13")
+    assert [it["id"] for it in week["liturgy"]["items"] if it["type"] == "reading"] == \
+        ["advent-candle", "reading", "institution"]
+    week["pew_bible_page"] = 791
+    for html in (render.render_scroll(week, store), render.render_print(week, store)):
+        assert html.count("Pew Bible, p. 791") == 1
+        assert "Haggai 2:10–19 &middot; Pew Bible, p. 791" in html
