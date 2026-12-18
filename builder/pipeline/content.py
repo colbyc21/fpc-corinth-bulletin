@@ -184,6 +184,8 @@ def merge_tidy(week: dict, res: dict) -> dict:
     flags that belong to these sections and leaves the liturgy's alone."""
     w = deepcopy(week)
     flags = list(res["flags"])
+    if w.get("kind") == "special":   # a special service fills only the roles it has
+        flags = [f for f in flags if not f["where"].startswith("serve.")]
     changes = list(res["changes"])
     typed_anns = w.get("announcements") or []
     if len(res["announcements"]) == len(typed_anns):

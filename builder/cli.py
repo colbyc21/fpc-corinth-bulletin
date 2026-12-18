@@ -47,7 +47,10 @@ def cmd_new(args) -> int:
     if path.exists() and not args.force:
         print(f"{path} exists; use --force to overwrite", file=sys.stderr)
         return 1
-    week = weekmod.scaffold(args.date, serve=s.serve_for(args.date), calendar=calendar_feed.week_calendar(s, args.date))
+    if args.special:   # a one-off service on another day: named on the cover, Those Who Serve typed by hand
+        week = weekmod.scaffold(args.date, calendar=calendar_feed.week_calendar(s, args.date), special=args.special)
+    else:
+        week = weekmod.scaffold(args.date, serve=s.serve_for(args.date), calendar=calendar_feed.week_calendar(s, args.date))
     weekmod.save_week(week, path)
     print(path)
     return 0
@@ -306,7 +309,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
 
     sub.add_parser("init-db").set_defaults(fn=cmd_init_db)
-    s = sub.add_parser("new"); s.add_argument("date"); s.add_argument("--force", action="store_true"); s.set_defaults(fn=cmd_new)
+    s = sub.add_parser("new"); s.add_argument("date"); s.add_argument("--force", action="store_true"); s.add_argument("--special", metavar="NAME", help="a one-off service on another day, e.g. 'Christmas Eve Candlelight Service'"); s.set_defaults(fn=cmd_new)
     s = sub.add_parser("intake"); s.add_argument("date")
     for opt in ("--liturgy", "--sermon", "--content", "--announcements"):
         s.add_argument(opt)

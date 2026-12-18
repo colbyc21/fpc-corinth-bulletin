@@ -1,15 +1,16 @@
 {% extends "base.html" %}
 {% block title %}{{ d | long_date }}{% endblock %}
 {% block content %}
-<h1>{{ d | long_date }} <span class="pill {{ status.status }}">{{ status.status }}</span> <a class="muted" style="font-size:0.85rem;font-weight:400" href="/weeks/{{ d }}/email">The Friday Email for this week →</a></h1>
-{% if week %}<p class="muted">{{ week.subtitle_override or week.liturgical_day }} · Sermon: “{{ week.sermon.title }}” · {{ week.sermon.preacher }}</p>{% endif %}
+{% set this = 'this service' if special else 'this Sunday' %}
+<h1>{% if special %}{{ d | weekday_long_date }} <span class="pill">special service</span>{% else %}{{ d | long_date }}{% endif %} <span class="pill {{ status.status }}">{{ status.status }}</span>{% if not special %} <a class="muted" style="font-size:0.85rem;font-weight:400" href="/weeks/{{ d }}/email">The Friday Email for this week →</a>{% endif %}</h1>
+{% if week %}<p class="muted">{{ week.subtitle_override or week.liturgical_day }}{% if week.sermon.title or not special %} · Sermon: “{{ week.sermon.title }}” · {{ week.sermon.preacher }}{% else %} · no sermon{% endif %}</p>{% endif %}
 {% if error %}<div class="flash bad">week.json does not validate: {{ error }}. Fix it in the JSON editor at the bottom.</div>{% endif %}
 
 <nav class="steps">
   <a href="#inputs"><span>1</span> Inputs</a><a href="#details"><span>2</span> Details</a><a href="#build"><span>3</span> Build &amp; proof</a><a href="#publish"><span>4</span> Publish</a>
 </nav>
 
-<h2 id="inputs">1 · The pastor’s files</h2>
+<h2 id="inputs">1 · {% if special %}The order of service{% else %}The pastor’s files{% endif %}</h2>
 <div class="card">
   <form method="post" action="/weeks/{{ d }}/intake" enctype="multipart/form-data" class="row">
     <div><label>Liturgy (.docx) {% if inputs.liturgy %}<span class="ok">✓ on file</span>{% endif %}</label><input type="file" name="liturgy" accept=".docx"></div>
@@ -28,11 +29,11 @@
 </div>
 
 {% if week %}
-<h2 id="details">2 · Details for this Sunday</h2>
+<h2 id="details">2 · Details for {{ this }}</h2>
 <form method="post" action="/weeks/{{ d }}/form">
 <div class="card">
   <div class="row">
-    <div><label>Cover subtitle (blank = “{{ week.liturgical_day }}”)</label><input type="text" name="subtitle_override" value="{{ week.subtitle_override or '' }}" placeholder="e.g. Reformation Sunday"></div>
+    <div><label>{% if special %}Name of the service on the cover{% else %}Cover subtitle{% endif %} (blank = “{{ week.liturgical_day }}”)</label><input type="text" name="subtitle_override" value="{{ week.subtitle_override or '' }}" placeholder="e.g. {{ 'Christmas Eve Candlelight Service' if special else 'Reformation Sunday' }}"></div>
     <div class="narrow"><label>&nbsp;</label><label class="check"><input type="checkbox" name="communion" {% if week.special.communion %}checked{% endif %}> Communion</label></div>
     <div class="narrow"><label>&nbsp;</label><label class="check"><input type="checkbox" name="canvass" {% if week.special.canvass %}checked{% endif %}> Every Member Canvass</label></div>
     <div><label>Children's Church wording</label><select name="welcome_variant">{% for v, lbl in (('regular','Regular schedule'),('school_break','School break'),('custom','Custom')) %}<option value="{{ v }}" {% if week.welcome_variant == v %}selected{% endif %}>{{ lbl }}</option>{% endfor %}</select></div>
@@ -44,11 +45,11 @@
 <div class="card">
   <h3>Sermon</h3>
   <div class="row">
-    <div style="flex:2 1 260px"><label>Title</label><input type="text" name="sermon_title" value="{{ week.sermon.title }}" required></div>
-    <div><label>Scripture</label><input type="text" name="sermon_scripture" value="{{ week.sermon.scripture }}" required></div>
+    <div style="flex:2 1 260px"><label>Title</label><input type="text" name="sermon_title" value="{{ week.sermon.title }}" {% if not special %}required{% endif %}></div>
+    <div><label>Scripture</label><input type="text" name="sermon_scripture" value="{{ week.sermon.scripture }}" {% if not special %}required{% endif %}></div>
     <div><label>Preacher</label><input type="text" name="sermon_preacher" value="{{ week.sermon.preacher }}"></div>
   </div>
-  <p class="muted">{% if week.sermon.missing %}No sermon notes yet: the notes page prints as a fill-in page. Upload the Sermon Notes above when they arrive.{% else %}{{ week.sermon.points | length }} point(s) and {{ week.sermon.intro | length }} intro paragraph(s) from the Sermon Notes. Change the wording through the chat box below.{% endif %}</p>
+  <p class="muted">{% if special and not week.sermon.title %}Leave the title blank if this service has no sermon or homily: the booklet’s notes page is then a plain page of lines, and the phone page has no sermon section.{% elif week.sermon.missing %}No sermon notes yet: the notes page prints as a fill-in page. Upload the Sermon Notes above when they arrive.{% else %}{{ week.sermon.points | length }} point(s) and {{ week.sermon.intro | length }} intro paragraph(s) from the Sermon Notes. Change the wording through the chat box below.{% endif %}</p>
 </div>
 
 <div class="card">
@@ -60,7 +61,7 @@
 
 <div class="card">
   <h3>Flower dedication</h3>
-  {% if roster_flowers %}<p class="muted">On the roster for flowers this Sunday: <strong>{{ roster_flowers }}</strong></p>{% endif %}
+  {% if roster_flowers %}<p class="muted">On the roster for flowers {{ this }}: <strong>{{ roster_flowers }}</strong></p>{% endif %}
   <div class="row">
     <div style="flex:3 1 300px"><label>The flowers adorning the sanctuary today are given …</label><input type="text" name="flowers_given" value="{{ week.flowers.given if week.flowers else '' }}" placeholder="in honor of … / in loving memory of …  (blank = no dedication)"></div>
     <div><label>Signed</label><input type="text" name="flowers_signed" value="{{ week.flowers.signed if week.flowers else '' }}"></div>
@@ -98,7 +99,7 @@
 <div class="card">
   <h3>Sign-up inserts</h3>
   <p>{% for key, label in inserts.items() %}<label class="check"><input type="checkbox" name="insert_{{ key }}" {% if key in week.inserts %}checked{% endif %}> {{ label }}</label>{% endfor %}</p>
-  <p class="muted">Tick the half-sheets that go in this Sunday’s bulletin; each one’s PDF is then under step 3. <a href="/inserts/new?week={{ d }}">Make a new insert for this Sunday →</a>{% if week.announcements %} Or start one from an announcement: {% for a in week.announcements %}<a href="/inserts/new?week={{ d }}&amp;ann={{ loop.index0 }}">{{ a.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}</p>
+  <p class="muted">Tick the half-sheets that go in this bulletin; each one’s PDF is then under step 3. <a href="/inserts/new?week={{ d }}">Make a new insert for {{ this }} →</a>{% if week.announcements %} Or start one from an announcement: {% for a in week.announcements %}<a href="/inserts/new?week={{ d }}&amp;ann={{ loop.index0 }}">{{ a.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}</p>
 </div>
 
 <div class="card">
@@ -108,7 +109,8 @@
     <div><label>{{ ROLE_LABELS[role] }}</label><input type="text" name="serve_{{ role }}" value="{{ week.serve[role] or '' }}" {% if not week.serve[role] %}class="blank"{% endif %}></div>
     {% endfor %}
   </div>
-  <p class="muted">Blank roles print nothing and are flagged. <button type="submit" class="quiet" formaction="/weeks/{{ d }}/refresh/serve" formmethod="post" title="Replace these with the roster table's row for this Sunday">Refresh from roster</button></p>
+  {% if special %}<p class="muted">Type in who serves at this service; the roster table is for Sundays, so nothing is filled in for you. Blank roles print nothing, and if every role is blank the “Those Who Serve Today” heading is left off.</p>
+  {% else %}<p class="muted">Blank roles print nothing and are flagged. <button type="submit" class="quiet" formaction="/weeks/{{ d }}/refresh/serve" formmethod="post" title="Replace these with the roster table's row for this Sunday">Refresh from roster</button></p>{% endif %}
 </div>
 
 <div class="card">
@@ -222,7 +224,7 @@
 
 <details style="margin-top:1.5rem"><summary class="muted">Advanced: week.json</summary>
 <div class="card">
-  <p class="muted">The single source of truth for this Sunday. Everything above edits this file; edit it directly only if you know the schema. It is validated on save.</p>
+  <p class="muted">The single source of truth for {{ this }}. Everything above edits this file; edit it directly only if you know the schema. It is validated on save.</p>
   <form method="post" action="/weeks/{{ d }}/json">
     <textarea class="code" name="raw" spellcheck="false">{{ raw }}</textarea>
     <p style="margin-top:0.6rem"><button type="submit">Save week.json</button></p>

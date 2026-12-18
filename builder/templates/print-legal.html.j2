@@ -26,8 +26,8 @@
         </div>
 {%- elif it.type == "sermon" %}
         <div class="split-line">
-          <p class="{{ cls }}">{{ it.title }}: <span style="font-weight:normal; font-style:italic; font-size:10pt;">{{ sermon.title | q }}</span></p>
-          <span class="attr">{{ sermon.preacher }}</span>
+          <p class="{{ cls }}">{{ it.title }}{% if has_sermon %}: <span style="font-weight:normal; font-style:italic; font-size:10pt;">{{ sermon.title | q }}</span>{% endif %}</p>
+          <span class="attr">{% if has_sermon %}{{ sermon.preacher }}{% endif %}</span>
         </div>
 {%- elif it.ref %}
         <p class="{{ cls }}">{{ star(it) }}{{ it.title }}: <span style="font-weight:normal;">{{ it.ref }}</span></p>
@@ -517,6 +517,7 @@
 
       <hr class="thin">
 {% endif %}
+{% if serve_scroll %}
 
       <div class="section">
         <h3>Those Who Serve Today</h3>
@@ -532,6 +533,7 @@
       </div>
 
       <hr class="thin">
+{% endif %}
 
       <div class="section">
         <h3>Church Staff</h3>
@@ -659,9 +661,14 @@
 {%- endif %}
     <div class="sermon-notes-page">
       <hr>
+{%- if has_sermon %}
       <h2 style="margin-top:0.08in; margin-bottom:0.03in;">Sermon Notes</h2>
       <p class="sermon-title" style="margin-bottom:0.02in;">{{ sermon.title | q }}</p>
-      <p class="sermon-text" style="margin-bottom:0;">{{ sermon.preacher }} &nbsp;&middot;&nbsp; {{ sermon.scripture }}</p>
+      <p class="sermon-text" style="margin-bottom:0;">{{ sermon.preacher }}{% if sermon.scripture %} &nbsp;&middot;&nbsp; {{ sermon.scripture }}{% endif %}</p>
+{%- else %}
+      {#- a special service without a sermon: a plain page of lines #}
+      <h2 style="margin-top:0.08in; margin-bottom:0.03in;">Notes</h2>
+{%- endif %}
 
       <hr class="thin" style="margin-bottom:0.06in;">
 {% for p in sermon.intro %}

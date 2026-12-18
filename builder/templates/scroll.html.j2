@@ -11,7 +11,7 @@
 {%- elif it.type == "reading" %}
         <p class="worship-heading">{{ star(it) }}{{ it.title }} <span class="worship-attr">{{ it.ref }}{% if week.pew_bible_page and it.id == "reading" %} &middot; Pew Bible, p. {{ week.pew_bible_page }}{% endif %}</span></p>
 {%- elif it.type == "sermon" %}
-        <p class="worship-heading">{{ it.title }}: <span class="worship-attr">{{ sermon.title | q }} &middot; {{ sermon.preacher }}</span></p>
+        <p class="worship-heading">{{ it.title }}{% if has_sermon %}: <span class="worship-attr">{{ sermon.title | q }} &middot; {{ sermon.preacher }}</span>{% endif %}</p>
 {%- elif it.ref %}
         <p class="worship-heading">{{ star(it) }}{{ it.title }}: <span style="font-weight:normal;">{{ it.ref }}</span></p>
 {%- else %}
@@ -988,6 +988,7 @@
   </section>
 {%- endfor %}
 
+{% if has_sermon %}
   <!-- ═══════════ SERMON NOTES ═══════════ -->
   <section class="bulletin-section sermon-section">
     <div class="reveal">
@@ -996,7 +997,7 @@
       <!-- MISSING: Sermon Notes docx had not arrived when this was built; fill-in page used. -->
 {%- endif %}
       <p class="sermon-title">{{ sermon.title | q }}</p>
-      <p class="sermon-text-ref">{{ sermon.preacher }} &nbsp;&middot;&nbsp; {{ sermon.scripture }}</p>
+      <p class="sermon-text-ref">{{ sermon.preacher }}{% if sermon.scripture %} &nbsp;&middot;&nbsp; {{ sermon.scripture }}{% endif %}</p>
       <p class="sermon-listen" data-sermon-date="{{ date }}" hidden><a href="https://sermons.fpccorinth.org/" target="_blank" rel="noopener">&#9654;&nbsp; Listen to this sermon</a></p>
 {% for p in sermon.intro %}
 {%- if loop.last %}
@@ -1034,6 +1035,7 @@
 {%- endif %}
     </div>
   </section>
+{% endif %}
 {% if week.announcements or flowers %}
 
   <!-- ═══════════ ANNOUNCEMENTS ═══════════ -->
@@ -1078,6 +1080,7 @@
   <!-- ═══════════ THOSE WHO SERVE / STAFF ═══════════ -->
   <section class="bulletin-section">
     <div class="reveal">
+{%- if serve_scroll %}
       <p class="section-heading">Those Who Serve Today</p>
 
       <div class="serve-grid">
@@ -1085,6 +1088,7 @@
         <p class="serve-line"><span class="role">{{ role }}</span> &mdash; {{ who }}</p>
 {%- endfor %}
       </div>
+{%- endif %}
 
       <p class="section-heading" style="margin-top:1.2rem;">Church Staff</p>
 

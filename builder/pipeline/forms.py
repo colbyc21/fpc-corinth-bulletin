@@ -88,7 +88,10 @@ def form_to_week(week: dict, form: dict) -> dict:
     s["title"] = _s(form, "sermon_title")
     s["scripture"] = _s(form, "sermon_scripture")
     s["preacher"] = _s(form, "sermon_preacher") or "Rev. Waring Porter"
-    if not s["title"] or not s["scripture"]:
+    if w.get("kind") == "special":
+        if not s["title"]:  # a service of lessons and carols has no sermon: nothing prints for it
+            s.update(intro=[], points=[], missing=True)
+    elif not s["title"] or not s["scripture"]:
         raise ValueError("Sermon title and scripture are required")
 
     given = _s(form, "flowers_given")

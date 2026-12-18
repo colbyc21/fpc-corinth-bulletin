@@ -171,6 +171,8 @@ def context(week: dict, store: Store | None = None) -> dict:
         "scroll_sections": scroll_sections(week),
         "overrides_css": overrides_css(week),
         "communion": week["special"].get("communion", False),
+        "special_service": weekmod.is_special(week),
+        "has_sermon": bool(sermon.get("title")) or not weekmod.is_special(week),
         "flowers": week.get("flowers"),
         "site_url": config.SITE_URL,
         "build_id": time.strftime("%Y%m%dT%H%M%S"),

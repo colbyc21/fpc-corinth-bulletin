@@ -53,9 +53,11 @@ def intake(date: str, *, store: Store, liturgy: Path | None = None, sermon: Path
         if not ser_text:
             # a SERMON OUTLINE block in the liturgy docx stands in for the notes
             pass
-        raw = parsemod.parse_documents(date, lit_text, ser_text, store=store, example=example)
+        special = weekmod.is_special(week)
+        raw = parsemod.parse_documents(date, lit_text, ser_text, store=store, example=example,
+                                       special=(week.get("subtitle_override") or "special service") if special else None)
         jobs.append(raw.pop("_job"))
-        res = parsemod.postprocess(date, raw, store)
+        res = parsemod.postprocess(date, raw, store, special=special)
         week["liturgy"] = res["liturgy"]
         week["sermon"] = {**week.get("sermon", {}), **res["sermon"]}
         week["special"] = res["special"]
@@ -73,7 +75,8 @@ def intake(date: str, *, store: Store, liturgy: Path | None = None, sermon: Path
         raw = contentmod.copyedit(date, c_text, ann_text, store=store, example=example)
         jobs.append(raw.pop("_job"))
         res = contentmod.postprocess(date, raw)
-        week["subtitle_override"] = res["subtitle_override"]
+        if res["subtitle_override"] or not weekmod.is_special(week):   # a special service keeps its name
+            week["subtitle_override"] = res["subtitle_override"]
         week["flowers"] = res["flowers"]
         week["announcements"] = res["announcements"]
         week["serve"] = {k: v for k, v in res["serve"].items() if v}
@@ -81,7 +84,7 @@ def intake(date: str, *, store: Store, liturgy: Path | None = None, sermon: Path
         found = _inserts(res["announcements"], ann_text)
         week["inserts"] = found + [i for i in week.get("inserts", []) if i not in KNOWN_INSERTS and i not in found]
         week["layout"]["announcement_columns"] = None
-        flags += res["flags"]
+        flags += [f for f in res["flags"] if not (weekmod.is_special(week) and f["where"].startswith("serve."))]
         changes += res["changes"]
 
     week["liturgical_day"] = dates.liturgical_day(date)

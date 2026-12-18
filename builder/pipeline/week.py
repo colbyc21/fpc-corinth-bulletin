@@ -111,6 +111,7 @@ def save_week(week: dict, path: Path | None = None) -> Path:
 def with_defaults(week: dict) -> dict:
     """Fill optional sections so templates never test for missing keys."""
     w = deepcopy(week)
+    w.setdefault("kind", "sunday")
     w.setdefault("liturgical_day", None)
     w.setdefault("subtitle_override", None)
     w.setdefault("special", {})
@@ -155,6 +156,11 @@ def subtitle(week: dict) -> str:
     return week.get("subtitle_override") or week.get("liturgical_day") or dates.liturgical_day(week["date"])
 
 
+def is_special(week: dict) -> bool:
+    """A one-off service on another day (Christmas Eve, Maundy Thursday), not the Sunday bulletin."""
+    return week.get("kind") == "special"
+
+
 def default_pages(items: list[dict]) -> dict[str, list[str]]:
     """The usual shape: p3 through the first hymn, p4 the next two items,
     p5 through the item before the Scripture Reading, p6 the rest.
@@ -189,8 +195,12 @@ def notes_by_item(week: dict) -> dict[str, dict]:
 
 
 def scaffold(date: str, *, serve: dict | None = None, calendar: list | None = None,
-             preacher: str = "Rev. Waring Porter") -> dict:
-    """A new week with the standing liturgy skeleton, ready for the form."""
+             preacher: str = "Rev. Waring Porter", special: str | None = None) -> dict:
+    """A new week with the standing liturgy skeleton, ready for the form.
+
+    ``special`` is the name of a one-off service ("Christmas Eve Candlelight
+    Service"): it goes on the cover, and Those Who Serve starts empty, to be
+    typed on the week page, because the roster table is Sundays only."""
     skeleton: list[dict[str, Any]] = [
         {"id": "gathering", "type": "section", "title": "Gathering"},
         {"id": "piano-prelude", "type": "plain", "title": "The Piano Prelude"},
@@ -221,14 +231,15 @@ def scaffold(date: str, *, serve: dict | None = None, calendar: list | None = No
     ]
     week = {
         "date": date,
+        "kind": "special" if special else "sunday",
         "liturgical_day": dates.liturgical_day(date),
-        "subtitle_override": None,
+        "subtitle_override": special or None,
         "special": {"communion": False, "canvass": False},
         "pew_bible_page": None,
         "welcome_variant": "regular",
         "flowers": None,
         "announcements": [],
-        "serve": serve or {},
+        "serve": {} if special else (serve or {}),
         "staff": None,
         "calendar": calendar or [],
         "liturgy": {"items": skeleton, "notes": []},

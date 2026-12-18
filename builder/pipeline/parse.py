@@ -13,7 +13,7 @@ import re
 from pathlib import Path
 
 from builder import config
-from builder.pipeline import extract, model, names
+from builder.pipeline import dates, extract, model, names
 from builder.pipeline.store import Store
 
 ITEM_TYPES = ["section", "plain", "scripture", "responsive", "corporate", "hymn", "music", "speaker", "reading", "sermon"]
@@ -103,11 +103,24 @@ def system_prompt(example: str | None = EXAMPLE_DATE) -> str:
     return "\n\n".join(parts)
 
 
+SPECIAL_NOTE = (
+    "This is a one-off special service ({name}), not the Sunday service. Follow the document's own order and wording: "
+    "do not add standing Sunday items it does not list (Greetings & Announcements, tithes, the children's dismissal) and "
+    "add section headings only where the document's order clearly falls into parts. Reuse the standing ids where an item "
+    "is the same thing; give everything else (lessons, carols, the candle lighting) its own short id. Carols and hymns "
+    "with a number are `hymn` items; a lesson is a `reading` with its own id. If there is no sermon or homily, return an "
+    "empty sermon title and scripture with `missing` true, and do not flag it."
+)
+
+
 def parse_documents(date: str, liturgy_text: str, sermon_text: str | None, *, store: Store,
-                    job: model.Job | None = None, example: str | None = EXAMPLE_DATE) -> dict:
+                    job: model.Job | None = None, example: str | None = EXAMPLE_DATE, special: str | None = None) -> dict:
     """Run the model on the extracted text. Returns the raw structured answer."""
     job = job or model.Job("parse", date, store)
-    user = [f"Sunday: {date}.", "", "## Liturgy document", "```", liturgy_text.strip(), "```"]
+    user = [f"Sunday: {date}." if not special else f"Service date: {date} ({dates.weekday_long_date(date)}).", ""]
+    if special:
+        user += [SPECIAL_NOTE.format(name=special), ""]
+    user += ["## Liturgy document", "```", liturgy_text.strip(), "```"]
     if sermon_text:
         user += ["", "## Sermon Notes document", "```", sermon_text.strip(), "```"]
     else:
@@ -186,7 +199,7 @@ def house_punctuation(s: str | None) -> str | None:
     return s.strip()
 
 
-def postprocess(date: str, parsed: dict, store: Store) -> dict:
+def postprocess(date: str, parsed: dict, store: Store, special: bool = False) -> dict:
     """Clean the model's answer into week.json shape; returns {liturgy, sermon, special, pew_bible_page, flags, changes}."""
     flags = list(parsed.get("flags", []))
     items = []
@@ -204,7 +217,7 @@ def postprocess(date: str, parsed: dict, store: Store) -> dict:
             clean["piece"] = f"{clean.get('piece') or ''} ({clean.pop('ref').strip('() ')})".strip()
         items.append(clean)
     ids = [it["id"] for it in items]
-    if "greetings" not in ids:
+    if "greetings" not in ids and not special:
         at = ids.index("piano-prelude") + 1 if "piano-prelude" in ids else 1
         items.insert(at, {"id": "greetings", "type": "plain", "title": "Greetings & Announcements"})
     seen: set[str] = set()
@@ -222,8 +235,8 @@ def postprocess(date: str, parsed: dict, store: Store) -> dict:
             continue
         notes.append({"for": n["for"], "label": house_punctuation(n["label"]).rstrip(":"), "text": house_punctuation(n["text"])})
     sermon = dict(parsed["sermon"])
-    sermon["title"] = house_punctuation(sermon["title"])
-    sermon["scripture"] = _DASH_RANGE.sub(r"\1–\2", house_punctuation(sermon["scripture"]))
+    sermon["title"] = house_punctuation(sermon.get("title")) or ""
+    sermon["scripture"] = _DASH_RANGE.sub(r"\1–\2", house_punctuation(sermon.get("scripture")) or "")
     sermon["intro"] = [house_punctuation(p) for p in sermon.get("intro", []) if p and p.strip()]
     pts = []
     for p in sermon.get("points", []):
@@ -234,7 +247,9 @@ def postprocess(date: str, parsed: dict, store: Store) -> dict:
         pts.append(q)
     sermon["points"] = pts
     sermon["missing"] = bool(sermon.get("missing")) or not (sermon["intro"] or sermon["points"])
-    if sermon["missing"]:
+    if special and not sermon["title"]:
+        sermon.update(scripture="", intro=[], points=[], missing=True)   # no sermon at this service: nothing to print or flag
+    elif sermon["missing"]:
         flags.append({"where": "sermon", "message": "No sermon notes this week; the notes page is a fill-in page."})
     flags += hymnal_check(items, store.standing("hymns"))
     page, why = pew_bible_page(sermon["scripture"], store.standing("pew-bible-pages"))

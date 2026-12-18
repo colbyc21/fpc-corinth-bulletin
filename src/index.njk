@@ -23,7 +23,7 @@ permalink: /index.html
 <head>
 <meta charset="UTF-8">
 <title>FPC Corinth Bulletin</title>
-{% if latestUrl %}<meta http-equiv="refresh" content="0; url={{ latestUrl }}">{% endif %}
+{% if latestUrl %}<noscript><meta http-equiv="refresh" content="0; url={{ latestUrl }}"></noscript>{% endif %}
 <style>
   html, body { margin: 0; background: #eceeea; color: #171200; font-family: 'Georgia', serif; }
   .pending { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-size: 0.95rem; color: #666558; }
@@ -32,10 +32,26 @@ permalink: /index.html
 <body>
 {% if latestUrl %}
 <div class="pending"><a href="{{ latestUrl }}" style="color:#666558;">Loading latest bulletin…</a></div>
+{# Which bulletin the front page opens is decided when it is opened, not when the site was built:
+   the nearest one dated today or later (in Corinth), else the most recent. With only Sunday
+   bulletins that is the newest one, as before; with a special service published ahead of its day
+   (Christmas Eve, Maundy Thursday) each bulletin gets the front page as its own day comes. #}
+{% set recent = [] %}
+{% for sb in scrollBulletins.slice(0, 12) %}{% set recent = (recent.push({date: sb.date, url: sb.url}), recent) %}{% endfor %}
+{% if latest %}{% set recent = (recent.push({date: latest.data.date | dateToPath, url: "/" + (latest.data.date | dateToPath) + "/"}), recent) %}{% endif %}
 <script>
-  if (!window.location.hash.includes('token')) {
-    window.location.replace("{{ latestUrl }}");
-  }
+  (function () {
+    if (window.location.hash.includes('token')) return;
+    var url = {{ latestUrl | dump | safe }};
+    try {
+      var list = {{ recent | dump | safe }}.sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; });
+      var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+      for (var i = 0; i < list.length; i++) {
+        if (list[i].date >= today) { url = list[i].url; break; }
+      }
+    } catch (e) {}
+    window.location.replace(url);
+  })();
 </script>
 {% else %}
 <div class="pending">No bulletins published yet. <a href="/about/" style="margin-left:0.4rem;color:#56736a;">About</a></div>

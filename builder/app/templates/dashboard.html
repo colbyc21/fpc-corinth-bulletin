@@ -1,27 +1,38 @@
 {% extends "base.html" %}
 {% block title %}Weeks{% endblock %}
 {% block content %}
-<h1>Sunday bulletins</h1>
+<h1>Bulletins</h1>
 
 <div class="card">
   <form method="post" action="/weeks/new" class="row">
-    <div><label for="date">Start a week</label>
+    <div><label for="date">Start a Sunday</label>
       <select id="date" name="date">{% for d in sundays %}<option value="{{ d }}">{{ d | long_date }}</option>{% endfor %}</select></div>
     <div class="narrow"><button type="submit">Create week.json</button></div>
     <div class="muted" style="flex:2 1 280px">Pre-fills the roster row and the calendar lines from the tables. If the week already exists you are taken to it.</div>
   </form>
 </div>
 
+<div class="card">
+  <form method="post" action="/weeks/new" class="row">
+    <div class="narrow"><label for="special-date">Start a special service</label>
+      <input id="special-date" type="date" name="date" min="{{ today }}" required></div>
+    <div><label for="special-name">Name of the service (printed on the cover)</label>
+      <input id="special-name" type="text" name="special" maxlength="80" placeholder="e.g. Christmas Eve Candlelight Service" required></div>
+    <div class="narrow"><button type="submit">Create</button></div>
+    <div class="muted" style="flex:2 1 280px">For a one-off service on another day: Christmas Eve, Maundy Thursday, a funeral or wedding. It gets its own booklet and phone page. Those Who Serve starts empty for you to type in, and a sermon is optional.</div>
+  </form>
+</div>
+
 <table>
-  <thead><tr><th>Sunday</th><th>Subtitle</th><th>Sermon</th><th>Status</th><th></th></tr></thead>
+  <thead><tr><th>Date</th><th>Subtitle</th><th>Sermon</th><th>Status</th><th></th></tr></thead>
   <tbody>
   {% for w in weeks %}
     <tr>
-      <td><a href="/weeks/{{ w.date }}">{{ w.date | long_date }}</a></td>
+      <td><a href="/weeks/{{ w.date }}">{% if w.special %}{{ w.date | weekday_long_date }}{% else %}{{ w.date | long_date }}{% endif %}</a>{% if w.special %} <span class="pill">special service</span>{% endif %}</td>
       <td>{{ w.subtitle }}</td>
       <td>{{ w.sermon }}</td>
       <td><span class="pill {{ w.status }}">{{ w.status }}</span>{% if w.published_commit %} <code>{{ w.published_commit }}</code>{% endif %}</td>
-      <td><a class="muted" href="/weeks/{{ w.date }}/email">Friday email</a> · <a class="muted" href="{{ site_url }}/scroll/{{ w.date }}/" target="_blank" rel="noopener">live page ↗</a></td>
+      <td>{% if not w.special %}<a class="muted" href="/weeks/{{ w.date }}/email">Friday email</a> · {% endif %}<a class="muted" href="{{ site_url }}/scroll/{{ w.date }}/" target="_blank" rel="noopener">live page ↗</a></td>
     </tr>
   {% else %}
     <tr><td colspan="5" class="muted">No week.json files yet.</td></tr>

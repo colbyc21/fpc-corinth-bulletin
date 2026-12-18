@@ -47,7 +47,7 @@ Self-service production of the Sunday bulletin on basecamp. The plan is in
 cd ~/bulletin-builder/repo
 PY=~/bulletin-builder/venv/bin/python
 $PY -m builder init-db
-$PY -m builder new 2026-11-08        # scaffold week.json from rosters + calendar
+$PY -m builder new 2026-11-08        # scaffold week.json from rosters + calendar (--special NAME: a service on another day)
 $PY -m builder intake 2026-11-08 --liturgy "2026-11-08 Liturgy.docx" --sermon "2026-11-08 Sermon Notes.docx" \
     --content bulletin-content-2026-11-08.rtf --announcements Announcements.rtf   # model parse → week.json
 $PY -m builder build 2026-11-08 --fit  # HTML, PDF, overflow table, proof PNGs; --fit runs the model fit loop on overflow
@@ -60,6 +60,35 @@ Environment: `BUILDER_REPO` (clone to build in; defaults to the repo this
 code is in), `BUILDER_VAR` (`~/bulletin-builder/var`), secrets in
 `~/.config/bulletin-builder/env` (`SESSION_SECRET`, `RESEND_API_KEY`,
 `EMAIL_FROM`, `ANTHROPIC_API_KEY`, `BUILDER_MODEL_CALLS`). `PUBLIC_BASE_URL` is set in the unit file: it is the address the magic links point at and, when it is https, makes the session cookie Secure.
+
+## Special services (not on a Sunday)
+
+A one-off bulletin for Christmas Eve, Maundy Thursday and the like is a week
+file like any other, keyed by its own date, with `"kind": "special"`. Start it
+from “Start a special service” on the dashboard (a date and the service's
+name) or with `$PY -m builder new 2026-12-24 --special "Christmas Eve
+Candlelight Service"`; a Sunday date is refused there, because a date holds one
+bulletin. What differs from a Sunday:
+
+* the name is the cover subtitle (`subtitle_override`), and reading a content
+  file does not blank it;
+* Those Who Serve starts empty and is typed on the week page: the roster table
+  is Sundays only, so nothing is pulled in and “Refresh from roster” is not
+  offered. Blank roles are not flagged, and with every role blank the heading
+  is left off both pages;
+* a sermon is optional. With no title the liturgy's Sermon line (if any) prints
+  bare, page 7 is a plain “Notes” page and the phone page has no Sermon Notes
+  section;
+* the liturgy parse is told to follow the document's own order and not to add
+  the standing Sunday items (`parse.SPECIAL_NOTE`);
+* no Friday email link.
+
+Build, proof, chat, inserts and publish are the same. On the public site the
+front page (`src/index.njk`) chooses when it is opened, not when the site was
+built: the nearest bulletin dated today or later in Corinth, else the most
+recent. So a Christmas Eve bulletin published early does not take the front
+page (and the QR code) from the Sunday before it, and gives it up to the next
+Sunday's bulletin once the 24th has passed.
 
 ## Model steps and spend
 

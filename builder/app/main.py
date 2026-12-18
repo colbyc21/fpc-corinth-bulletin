@@ -34,6 +34,7 @@ app = FastAPI(title="FPC Bulletin Builder", docs_url=None, redoc_url=None, opena
 templates = Jinja2Templates(directory=str(Path(__file__).parent / "templates"))
 templates.env.filters["long_date"] = dates.long_date
 templates.env.filters["month_day"] = dates.month_day
+templates.env.filters["weekday_long_date"] = dates.weekday_long_date
 templates.env.filters["recurrence_parts"] = calendar_feed.recurrence_parts
 templates.env.filters["describe_recurrence"] = calendar_feed.describe_recurrence
 templates.env.globals.update(ROLE_LABELS=ROLE_LABELS, ROSTER_ROLES=ROSTER_ROLES, ROSTER_COLUMNS=ROSTER_COLUMNS,
@@ -147,9 +148,10 @@ def list_weeks() -> list[dict]:
             w = json.loads(p.read_text())
             sermon = w.get("sermon", {}).get("title", "")
             sub = w.get("subtitle_override") or w.get("liturgical_day") or ""
+            special = w.get("kind") == "special"
         except Exception:
-            sermon, sub = "(unreadable week.json)", ""
-        out.append({"date": d, "sermon": sermon, "subtitle": sub, **status.get(d, {"status": "draft"})})
+            sermon, sub, special = "(unreadable week.json)", "", False
+        out.append({"date": d, "sermon": sermon, "subtitle": sub, "special": special, **status.get(d, {"status": "draft"})})
     return out
 
 
@@ -157,19 +159,29 @@ def list_weeks() -> list[dict]:
 def dashboard(request: Request, user: dict = Depends(need("editor"))):
     nxt = dates.next_sunday()
     return page(request, "dashboard.html", user, weeks=list_weeks()[:30], next_sunday=nxt.isoformat(),
-                sundays=[(nxt + timedelta(weeks=i)).isoformat() for i in range(0, 6)])
+                sundays=[(nxt + timedelta(weeks=i)).isoformat() for i in range(0, 6)], today=date.today().isoformat())
 
 
 @app.post("/weeks/new")
-def week_new(date_: str = Form(..., alias="date"), user: dict = Depends(need("editor"))):
-    d = check_date(date_)
+def week_new(date_: str = Form(..., alias="date"), special: str = Form(""), user: dict = Depends(need("editor"))):
+    """Start a Sunday, or (``special`` = the service's name) a one-off service on another day."""
+    try:
+        d = check_date(date_)
+    except (HTTPException, ValueError):
+        return RedirectResponse(f"/?m={_q('Not started: choose a date for the service')}", status_code=303)
+    special = " ".join(special.split())
     s = store()
     path = weekmod.week_path(d)
     if not path.exists():
-        week = weekmod.scaffold(d, serve=s.serve_for(d), calendar=calendar_feed.week_calendar(s, d))
+        if special:
+            if dates.is_sunday(d):
+                return RedirectResponse(f"/?m={_q('Not started: ' + dates.long_date(d) + ' is a Sunday. Start it from the Sunday list; a bulletin date holds one service, and the cover subtitle can carry the occasion.')}", status_code=303)
+            week = weekmod.scaffold(d, calendar=calendar_feed.week_calendar(s, d), special=special)
+        else:
+            week = weekmod.scaffold(d, serve=s.serve_for(d), calendar=calendar_feed.week_calendar(s, d))
         weekmod.save_week(week, path)
         s.set_week_status(d, "draft")
-        s.log("week.new", user["email"], d)
+        s.log("week.new", user["email"], f"{d} special: {special}" if special else d)
     return RedirectResponse(f"/weeks/{d}", status_code=303)
 
 
@@ -189,7 +201,11 @@ def week_page(d: str, request: Request, user: dict = Depends(need("editor"))):
     wdir = config.week_dir(d)
     inputs = {slot: (wdir / pattern.format(d=d)).exists() or (wdir / pattern.format(d=d).replace(".rtf", ".txt")).exists()
               for slot, (pattern, _) in UPLOAD_SLOTS.items()}
-    return page(request, "week.html", user, d=d, raw=raw, week=week, error=error, report=report,
+    try:
+        special = json.loads(raw).get("kind") == "special"
+    except Exception:
+        special = False
+    return page(request, "week.html", user, d=d, raw=raw, week=week, error=error, report=report, special=special,
                 status=store().week_status(d), roster_flowers=store().flowers_for(d), has_pdf=(wdir / f"bulletin-{d}-legal.pdf").exists(),
                 has_scroll=(config.SCROLL_DIR / f"{d}.html").exists(),
                 panels=sorted(int(k) for k in (report or {}).get("panels", {})),
@@ -239,6 +255,8 @@ def week_refresh(d: str, what: str, user: dict = Depends(need("editor"))):
     s = store()
     week = weekmod.load_week(d)
     if what == "serve":
+        if weekmod.is_special(week):
+            raise HTTPException(400, "Those Who Serve is typed by hand for a special service; the roster is for Sundays.")
         week["serve"] = {k: v for k, v in s.serve_for(d).items() if v}
     elif what == "calendar":
         week["calendar"] = calendar_feed.week_calendar(s, d)
@@ -803,7 +821,7 @@ def insert_attach(slug: str, date_: str = Form(..., alias="date"), user: dict = 
     except Exception as e:
         return RedirectResponse(f"/inserts/{slug}?m={_q(f'Not saved: could not add it to {d}: {e}')}", status_code=303)
     store().log("insert.attach", user["email"], f"{slug} -> {d}")
-    return RedirectResponse(f"/weeks/{d}?m={_q('Insert added to this Sunday. Its PDF is under step 3')}#build", status_code=303)
+    return RedirectResponse(f"/weeks/{d}?m={_q('Insert added to that bulletin. Its PDF is under step 3')}#build", status_code=303)
 
 
 @app.get("/inserts/{slug}/{name}")

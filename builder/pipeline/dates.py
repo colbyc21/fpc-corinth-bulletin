@@ -45,6 +45,17 @@ def long_date(d: date | str) -> str:
     return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 
+def weekday_long_date(d: date | str) -> str:
+    """'Thursday, December 24, 2026'"""
+    d = parse_date(d) if isinstance(d, str) else d
+    return f"{d.strftime('%A')}, {long_date(d)}"
+
+
+def is_sunday(d: date | str) -> bool:
+    d = parse_date(d) if isinstance(d, str) else d
+    return d.weekday() == 6
+
+
 def month_day(d: date | str) -> str:
     """'November 3'"""
     d = parse_date(d) if isinstance(d, str) else d
