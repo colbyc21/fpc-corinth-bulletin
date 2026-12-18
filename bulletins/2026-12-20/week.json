@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-20",
+  "liturgical_day": "Fourth Sunday of Advent",
+  "subtitle_override": null,
+  "special": {
+    "communion": false,
+    "canvass": false
+  },
+  "pew_bible_page": null,
+  "welcome_variant": "regular",
+  "flowers": {
+    "given": "by members of the church.",
+    "message": null,
+    "quote": null,
+    "reference": null,
+    "closing": null,
+    "signed": null
+  },
+  "announcements": [],
+  "serve": {
+    "assisting_elder": "Brett Butler",
+    "ushers": "Alberto Albarracin, Ken Williams, Adam Kirk, Colby Carmichiel, & Andrew LeGoff",
+    "acolytes": "Hadley Howell & Blair Bryant",
+    "nursery": "Deborah Kiddy, Jennifer Sexton, Sarah Bynum, Deb Parker, Mary Elizabeth Pounders, & Laura Giaccaglini",
+    "circle_of_prayer": "Steve & Cindy Blair",
+    "childrens_church": "Jennifer Shipp",
+    "av_engineer": "Russell Smith"
+  },
+  "staff": null,
+  "calendar": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        "Candlelight Service, 4:30 p.m.",
+        "No Children’s Church"
+      ]
+    }
+  ],
+  "liturgy": {
+    "items": [
+      {
+        "id": "gathering",
+        "type": "section",
+        "title": "Gathering",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "piano-prelude",
+        "type": "plain",
+        "title": "The Piano Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "greetings",
+        "type": "plain",
+        "title": "Greetings & Announcements",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "advent-candle",
+        "type": "reading",
+        "title": "The Lighting of the Advent Candle — Nate & Sara Beth Alexander, Wells, Rory, Connor",
+        "ref": "1 John 4:9–11",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "introit",
+        "type": "music",
+        "title": "Introit",
+        "piece": "Ring the Bells on Christmas Day!",
+        "credit": "The Jo Anderson Handbell Choir",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "call-to-worship",
+        "type": "responsive",
+        "title": "Call to Worship",
+        "star": true,
+        "ref": "Psalm 89:1–4",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "I will sing of the Lord’s great love forever; with my mouth I will make your faithfulness known through all generations."
+          },
+          {
+            "who": "All",
+            "text": "I will declare that your love stands firm forever, that you have established your faithfulness in heaven itself."
+          },
+          {
+            "who": "Leader",
+            "text": "You said, “I have made a covenant with my chosen one, I have sworn to David my servant, ‘I will establish your line forever and make your throne firm through all generations.’”"
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn1",
+        "type": "hymn",
+        "title": "The Hymn",
+        "star": true,
+        "number": 135,
+        "piece": "While Shepherds Watched Their Flocks",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "ot-reading",
+        "type": "responsive",
+        "title": "Old Testament Reading",
+        "star": true,
+        "ref": "Psalm 89:19–29",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "Once you spoke in a vision, to your faithful people you said: “I have bestowed strength on a warrior; I have raised up a young man from among the people. I have found David my servant; with my sacred oil I have anointed him. My hand will sustain him; surely my arm will strengthen him. The enemy will not get the better of him; the wicked will not oppress him. I will crush his foes before him and strike down his adversaries."
+          },
+          {
+            "who": "All",
+            "text": "My faithful love will be with him, and through my name his horn will be exalted."
+          },
+          {
+            "who": "Leader",
+            "text": "I will set his hand over the sea, his right hand over the rivers. He will call out to me, ‘You are my Father, my God, the Rock my Savior.’ And I will appoint him to be my firstborn, the most exalted of the kings of the earth."
+          },
+          {
+            "who": "All",
+            "text": "I will maintain my love to him forever, and my covenant with him will never fail. I will establish his line forever, his throne as long as the heavens endure."
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "invocation",
+        "type": "corporate",
+        "title": "Prayer of Invocation & The Lord’s Prayer",
+        "star": true,
+        "text": "Our Father, who art in heaven, hallowed be thy Name. Thy Kingdom come, thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we forgive our debtors. Lead us not into temptation, but deliver us from evil. For thine is the kingdom, the power, and the glory, forever. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "word",
+        "type": "section",
+        "title": "Word",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "tithes",
+        "type": "plain",
+        "title": "The Giving of Tithes and Offerings",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "offertory",
+        "type": "plain",
+        "title": "The Offertory",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "doxology",
+        "type": "corporate",
+        "title": "The Doxology and Prayer of Dedication",
+        "star": true,
+        "text": "Praise God, from whom all blessings flow; Praise Him, all creatures here below; Praise Him above, ye heavenly host; Praise Father, Son, and Holy Ghost. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "children",
+        "type": "plain",
+        "title": "Children Dismissed to Children’s Church",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "reading",
+        "type": "reading",
+        "title": "Scripture Reading",
+        "ref": "Haggai 2:20–23",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "response",
+        "type": "responsive",
+        "title": "Scripture Response",
+        "ref": "Isaiah 40:6b, 8",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "All flesh is grass, and all its beauty is like the flower of the field;"
+          },
+          {
+            "who": "All",
+            "text": "The grass withers, the flower fades, but the Word of our God will stand forever. Amen."
+          }
+        ],
+        "star": false,
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "sermon",
+        "type": "sermon",
+        "title": "Homily",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "cantata",
+        "type": "music",
+        "title": "Choir Cantata",
+        "piece": "Come Now to Bethlehem",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "commitment",
+        "type": "plain",
+        "title": "Prayer of Commitment",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sending",
+        "type": "section",
+        "title": "Sending",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "benediction",
+        "type": "plain",
+        "title": "Benediction",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "choral-benediction",
+        "type": "music",
+        "title": "Choral Benediction",
+        "star": true,
+        "piece": "Amen, Joy to the World, Amen",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "postlude",
+        "type": "plain",
+        "title": "Postlude",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      }
+    ],
+    "notes": [
+      {
+        "for": "advent-candle",
+        "label": "The Advent Wreath",
+        "text": "As we light the Advent candles, we remember God’s covenant faithfulness. Just as Israel watched in darkness for the promised Messiah, the Church today watches in hope for Christ’s return. The growing light reminds us that Jesus Christ, the Light of the World, has come to dispel the darkness of sin and will come again to make all things new."
+      },
+      {
+        "for": "call-to-worship",
+        "label": "Call to Worship",
+        "text": "We are summoned to worship by God’s word, calling His people into His presence to honor Him in spirit and truth, opening a sacred conversation that unfolds throughout the service. We sing in response to God’s call to worship, which is a reminder that worship is at God’s initiative, not ours."
+      },
+      {
+        "for": "invocation",
+        "label": "The Lord’s Prayer",
+        "text": "In the Reformed faith, we recognize that the whole Word of God is of use to direct us in prayer, yet Christ gave us this specific prayer as a special rule and pattern. From its opening address to its closing doxology, the Lord’s Prayer teaches us to approach God with reverence and confidence, prioritizing his kingdom and glory while trusting him for our daily bread, pardon, and protection."
+      },
+      {
+        "for": "children",
+        "label": "Children’s Church",
+        "text": "Children ages 4 up to 4th grade are invited to come forward and exit out the side door for Children’s Church. Following the worship service, they may be picked up in the Fellowship Hall."
+      },
+      {
+        "for": "tithes",
+        "label": "The Offering",
+        "text": "As an act of worship, there are four ways you can give:\n1. Give in the plates: Offering plates are passed during a point in the service\n2. Give Online: Scan the QR code on the back of the pew\n3. Give by automatic draft: please contact the church office to set this up\n4. Give by Mail:"
+      }
+    ],
+    "intro": null
+  },
+  "sermon": {
+    "title": "Greater Glory: “I Have Chosen You”",
+    "scripture": "Haggai 2:20–23",
+    "preacher": "Rev. Waring Porter",
+    "intro": [],
+    "points": [],
+    "missing": true,
+    "notes_lines_per_point": 3,
+    "blank_lines": 18
+  },
+  "inserts": [],
+  "layout": {
+    "pages": {
+      "p3": [
+        "gathering",
+        "piano-prelude",
+        "greetings",
+        "advent-candle",
+        "introit",
+        "call-to-worship",
+        "hymn1"
+      ],
+      "p4": [
+        "ot-reading",
+        "invocation"
+      ],
+      "p5": [
+        "word",
+        "tithes",
+        "offertory",
+        "doxology",
+        "children"
+      ],
+      "p6": [
+        "reading",
+        "response",
+        "sermon",
+        "cantata",
+        "commitment",
+        "sending",
+        "benediction",
+        "choral-benediction",
+        "postlude"
+      ]
+    },
+    "page_style": {
+      "p4": {
+        "spread": false,
+        "row_gap": "3lh"
+      }
+    },
+    "announcement_columns": null,
+    "notes": [],
+    "overrides": []
+  },
+  "copyedit": {
+    "changes": [
+      {
+        "where": "flowers.message",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text “None” means the field is empty."
+      },
+      {
+        "where": "flowers.quote",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text “None” means the field is empty."
+      },
+      {
+        "where": "flowers.reference",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text “None” means the field is empty."
+      },
+      {
+        "where": "flowers.closing",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text “None” means the field is empty."
+      },
+      {
+        "where": "flowers.signed",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text “None” means the field is empty."
+      }
+    ],
+    "flags": [
+      {
+        "where": "call-to-worship",
+        "message": "Last Leader line opened a double quotation (“I have made a covenant…) that was never closed; added the closing ” after ‘…all generations.’ (as in NIV Psalm 89:4)."
+      },
+      {
+        "where": "sermon",
+        "message": "No Sermon Notes document and no SERMON OUTLINE block; sermon marked missing. The document calls it a “Homily” (cantata Sunday), so the item is titled “Homily” rather than “Sermon”; title taken from the Homily line."
+      },
+      {
+        "where": "advent-candle",
+        "message": "New item: Advent candle lighting classified as a speaker item (family names in name, 1 John 4:9–11 in ref, no quoted text supplied). The Advent Wreath margin note is attached to it."
+      },
+      {
+        "where": "introit",
+        "message": "Document says “Introit” (handbells), not “Choral Introit”; kept “Introit” and put The Jo Anderson Handbell Choir in credit as performer."
+      },
+      {
+        "where": "liturgy",
+        "message": "No Call to Confession, Prayer of Confession, Hymn of Response, Assurance or closing hymn this week; Sending section placed before the Benediction. The Offertory has no piece named."
+      },
+      {
+        "where": "sermon",
+        "message": "No sermon notes this week; the notes page is a fill-in page."
+      },
+      {
+        "where": "pew_bible_page",
+        "message": "No Pew Bible page known for Haggai 2:20–23; page omitted."
+      },
+      {
+        "where": "serve.greeters",
+        "message": "Greeters is blank; please confirm who is greeting on December 20."
+      },
+      {
+        "where": "announcements",
+        "message": "No announcements were submitted. Please confirm this is intended, for example whether a Christmas Eve service announcement should run."
+      },
+      {
+        "where": "serve.childrens_church",
+        "message": "Jennifer Shipp is listed for Children’s Church on December 20. The calendar note about no Children’s Church applies only to December 24, so please confirm."
+      },
+      {
+        "where": "flowers.signed",
+        "message": "The flower dedication has no named dedicator (“given by members of the church”). Please confirm this wording."
+      },
+      {
+        "where": "serve.greeters",
+        "message": "Greeters is blank on the content form."
+      }
+    ]
+  },
+  "welcome_custom": null
+}

@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-11T16:23:54+00:00",
+  "generated": "2026-12-18T19:27:59+00:00",
   "hymnal": "The Hymnal for Worship & Celebration",
   "hymnary_hymnal_url": "https://hymnary.org/hymnal/HWC1986",
-  "services": 46,
+  "services": 47,
   "since": "2026-01-25",
-  "through": "2026-12-13",
+  "through": "2026-12-20",
   "since_label": "January 25, 2026",
-  "through_label": "December 13, 2026",
+  "through_label": "December 20, 2026",
   "hymns": [
     {
       "number": "1",
@@ -697,6 +697,29 @@
         }
       ],
       "url": "https://hymnary.org/hymn/HWC1986/133"
+    },
+    {
+      "number": "135",
+      "title": "While shepherds watched their flocks by night",
+      "as_printed": [
+        "While Shepherds Watched Their Flocks"
+      ],
+      "tune": "CHRISTMAS",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-20",
+      "last": "2026-12-20",
+      "last_label": "December 20, 2026",
+      "dates": [
+        {
+          "date": "2026-12-20",
+          "label": "December 20, 2026",
+          "slot": "The Hymn",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/135"
     },
     {
       "number": "145",
