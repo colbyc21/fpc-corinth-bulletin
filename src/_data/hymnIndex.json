@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-18T19:27:59+00:00",
+  "generated": "2026-12-21T21:46:50+00:00",
   "hymnal": "The Hymnal for Worship & Celebration",
   "hymnary_hymnal_url": "https://hymnary.org/hymnal/HWC1986",
-  "services": 47,
+  "services": 48,
   "since": "2026-01-25",
-  "through": "2026-12-20",
+  "through": "2026-12-24",
   "since_label": "January 25, 2026",
-  "through_label": "December 20, 2026",
+  "through_label": "December 24, 2026",
   "hymns": [
     {
       "number": "1",
@@ -610,14 +610,15 @@
       "number": "125",
       "title": "Joy to the world! the Lord is come",
       "as_printed": [
-        "Joy to the World (vv. 1–2)"
+        "Joy to the World (vv. 1–2)",
+        "Joy to the World (vv. 1, 4)"
       ],
       "tune": "ANTIOCH",
       "in_hymnal": true,
-      "times": 1,
+      "times": 2,
       "first": "2026-12-13",
-      "last": "2026-12-13",
-      "last_label": "December 13, 2026",
+      "last": "2026-12-24",
+      "last_label": "December 24, 2026",
       "dates": [
         {
           "date": "2026-12-13",
@@ -625,6 +626,13 @@
           "slot": "The Hymn / Congregational Response",
           "verses": null,
           "parts": 2
+        },
+        {
+          "date": "2026-12-24",
+          "label": "December 24, 2026",
+          "slot": "Hymn of Joy",
+          "verses": null,
+          "parts": 1
         }
       ],
       "url": "https://hymnary.org/hymn/HWC1986/125"
@@ -683,15 +691,22 @@
       ],
       "tune": "MENDELSSOHN",
       "in_hymnal": true,
-      "times": 1,
+      "times": 2,
       "first": "2026-12-06",
-      "last": "2026-12-06",
-      "last_label": "December 6, 2026",
+      "last": "2026-12-24",
+      "last_label": "December 24, 2026",
       "dates": [
         {
           "date": "2026-12-06",
           "label": "December 6, 2026",
           "slot": "Congregational Response",
+          "verses": null,
+          "parts": 1
+        },
+        {
+          "date": "2026-12-24",
+          "label": "December 24, 2026",
+          "slot": "The Hymn of Response",
           "verses": null,
           "parts": 1
         }
@@ -729,10 +744,10 @@
       ],
       "tune": "ADESTE FIDELES",
       "in_hymnal": true,
-      "times": 1,
+      "times": 2,
       "first": "2026-11-29",
-      "last": "2026-11-29",
-      "last_label": "November 29, 2026",
+      "last": "2026-12-24",
+      "last_label": "December 24, 2026",
       "dates": [
         {
           "date": "2026-11-29",
@@ -740,9 +755,39 @@
           "slot": "Hymn",
           "verses": null,
           "parts": 1
+        },
+        {
+          "date": "2026-12-24",
+          "label": "December 24, 2026",
+          "slot": "The Hymn",
+          "verses": null,
+          "parts": 1
         }
       ],
       "url": "https://hymnary.org/hymn/HWC1986/145"
+    },
+    {
+      "number": "147",
+      "title": "Silent night, holy night",
+      "as_printed": [
+        "Silent Night! Holy Night!"
+      ],
+      "tune": "STILLE NACHT",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-24",
+      "last": "2026-12-24",
+      "last_label": "December 24, 2026",
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "label": "December 24, 2026",
+          "slot": "Hymn of Christ’s Birth",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/147"
     },
     {
       "number": "173",

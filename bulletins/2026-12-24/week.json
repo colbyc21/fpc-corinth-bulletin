@@ -1,0 +1,523 @@
+{
+  "date": "2026-12-24",
+  "kind": "special",
+  "liturgical_day": "Christmas Eve",
+  "subtitle_override": "Christmas Eve Candlelight Service",
+  "special": {
+    "communion": true,
+    "canvass": false
+  },
+  "pew_bible_page": null,
+  "welcome_variant": "custom",
+  "flowers": {
+    "given": "by members of the church.",
+    "message": null,
+    "quote": null,
+    "reference": null,
+    "closing": null,
+    "signed": null
+  },
+  "announcements": [
+    {
+      "title": "Christmas Poinsettia",
+      "body": "If you provided a poinsettia, please take it with you at the conclusion of the service."
+    }
+  ],
+  "serve": {},
+  "staff": null,
+  "calendar": [
+    {
+      "date": "2026-12-24",
+      "items": [
+        "Church Office closed until January 4"
+      ]
+    }
+  ],
+  "liturgy": {
+    "items": [
+      {
+        "id": "gathering",
+        "type": "section",
+        "title": "Gathering",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "greetings",
+        "type": "speaker",
+        "title": "Greetings",
+        "name": "John Burton Labas",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "advent-wreath",
+        "type": "speaker",
+        "title": "The Lighting of the Advent Wreath",
+        "text": "“The people walking in darkness have seen a great light; on those living in the land of deep darkness a light has dawned.” Isaiah 9:2",
+        "name": "Kyson Floyd, Adelyn Mathis, Tylan Mayes, Sheridan Shipp",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "call-to-worship",
+        "type": "responsive",
+        "title": "Call to Worship",
+        "star": true,
+        "ref": "Psalm 130:5–7; Joel 2:1",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "I wait for the Lord, my soul waits, and in his Word I hope. My soul waits for the Lord more than those who watch for the morning."
+          },
+          {
+            "who": "Congregation",
+            "text": "There is no darkness with you, O Lord."
+          },
+          {
+            "who": "Leader",
+            "text": "O Israel, hope in the Lord! For with the Lord there is steadfast love, and with him is plenteous redemption."
+          },
+          {
+            "who": "Congregation",
+            "text": "There is no darkness with you, O Lord."
+          },
+          {
+            "who": "Leader",
+            "text": "Glory to the Father and to the Son and to the Holy Spirit."
+          },
+          {
+            "who": "Congregation",
+            "text": "There is no darkness with you, O Lord."
+          },
+          {
+            "who": "Leader",
+            "text": "Blow the trumpet in Zion; sound the alarm on my holy hill. Let all who live in the land tremble, for the day of the Lord is coming. It is close at hand. Come, let us worship God."
+          }
+        ],
+        "name": "Henry Huggins",
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn1",
+        "type": "hymn",
+        "title": "The Hymn",
+        "star": true,
+        "number": 145,
+        "piece": "O Come, All Ye Faithful",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "word",
+        "type": "section",
+        "title": "Word",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "ot-reading",
+        "type": "reading",
+        "title": "The Old Testament Prophetic Reading",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false,
+        "ref": "Isaiah 7:10–14",
+        "name": "Mae Monaghan"
+      },
+      {
+        "id": "hymn2",
+        "type": "hymn",
+        "title": "The Hymn of Response",
+        "star": true,
+        "number": 133,
+        "piece": "Hark! The Herald Angels Sing",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "gospel-reading",
+        "type": "reading",
+        "title": "The Gospel Reading",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false,
+        "ref": "Luke 2:1–20",
+        "name": "Trey Williams"
+      },
+      {
+        "id": "invocation",
+        "type": "corporate",
+        "title": "Invocation & The Lord’s Prayer",
+        "text": "Our Father, who art in heaven, hallowed be thy Name. Thy Kingdom come, thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we forgive our debtors. Lead us not into temptation, but deliver us from evil. For thine is the kingdom, the power, and the glory, forever. Amen.",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false,
+        "name": "John Stanley"
+      },
+      {
+        "id": "children-meditation",
+        "type": "speaker",
+        "title": "Children’s Christmas Meditation",
+        "name": "Jennifer Shipp",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "tithes",
+        "type": "speaker",
+        "title": "The Offering (for The Deacon’s Fund)",
+        "text": "Ushers: Clark Carmichiel, Parker LeGoff, Drew Porter, Keller Roach",
+        "name": "Carter Lewis",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "offertory",
+        "type": "music",
+        "title": "Offertory",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "dedication",
+        "type": "speaker",
+        "title": "Prayer of Dedication",
+        "name": "Sarah Katherine Curtis",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "song-meditation",
+        "type": "music",
+        "title": "The Song of Meditation",
+        "piece": "O Holy Night",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false,
+        "credit": "Jan Pike"
+      },
+      {
+        "id": "sermon",
+        "type": "sermon",
+        "title": "Christmas Meditation",
+        "name": "Rev. Waring Porter",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "table",
+        "type": "section",
+        "title": "Table",
+        "scroll_only": true,
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sacrament",
+        "type": "plain",
+        "title": "The Sacrament of The Lord’s Supper",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "invitation",
+        "type": "plain",
+        "title": "Invitation to the Table",
+        "sub": true,
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "confession",
+        "type": "corporate",
+        "title": "Prayer of Confession",
+        "sub": true,
+        "text": "Holy Father, who sent Your one and only Son to bear the sin of the world and to bring life and light to sinners far and wide, we confess our need of Your gracious and forgiving love, for we have violated Your commandments by our thoughts, words, and deeds, and we are without excuse. On this holy night, we cast our sins upon Jesus and pray that You would heal us of our guilt and shame and of our wandering hearts, that we may serve You with glad obedience, to the everlasting glory of our Lord Jesus Christ.",
+        "silent_confession": true,
+        "star": false,
+        "lines": []
+      },
+      {
+        "id": "assurance",
+        "type": "scripture",
+        "title": "Assurance of Pardon",
+        "sub": true,
+        "ref": "Matthew 1:21",
+        "text": "“She will give birth to a son, and you are to give him the name Jesus, because he will save his people from their sins.”",
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "institution",
+        "type": "scripture",
+        "title": "The Words of Institution",
+        "sub": true,
+        "ref": "1 Corinthians 11:23–26",
+        "text": "“For I received from the Lord what I also delivered to you, that the Lord Jesus on the night when he was betrayed took bread, and when he had given thanks, he broke it, and said, ‘This is my body, which is for you. Do this in remembrance of me.’ In the same way also he took the cup, after supper, saying, ‘This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.’ For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.”",
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "partaking",
+        "type": "plain",
+        "title": "Partaking of the Bread & Cup",
+        "sub": true,
+        "star": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "christ-candle",
+        "type": "speaker",
+        "title": "Lighting of the Christ Candle",
+        "text": "“And the Word became flesh and dwelt among us, and we have seen his glory, the glory as of the only Son from the Father, full of grace and truth.” John 1:14",
+        "name": "Camden Lewis, Lucy Smith",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "candlelight",
+        "type": "plain",
+        "title": "Candlelight Ceremony",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "silent-night",
+        "type": "hymn",
+        "title": "Hymn of Christ’s Birth",
+        "star": true,
+        "text": "Silent night, holy night, All is calm, all is bright\nRound yon virgin mother and child. Holy infant so tender and mild,\nSleep in heavenly peace. Sleep in heavenly peace.\n \nSilent night, holy night, Shepherds quake at the sight,\nGlories stream from heaven afar, Heavenly hosts sing alleluia;\nChrist the Savior, is born! Christ the Savior, is born!\n\nSilent night, holy night, Son of God, love’s pure light\nRadiant beams from thy holy face, With the dawn of redeeming grace,\nJesus, Lord, at thy birth. Jesus, Lord, at thy birth.",
+        "number": 147,
+        "piece": "Silent Night! Holy Night!",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "thanksgiving",
+        "type": "speaker",
+        "title": "Prayer of Thanksgiving",
+        "star": true,
+        "name": "Andrew LeGoff",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sending",
+        "type": "section",
+        "title": "Sending",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false,
+        "text": "Silent night, holy night, All is calm, all is bright\nRound yon virgin mother and child. Holy infant so tender and mild,\nSleep in heavenly peace. Sleep in heavenly peace.\n \nSilent night, holy night, Shepherds quake at the sight,\nGlories stream from heaven afar, Heavenly hosts sing alleluia;\nChrist the Savior, is born! Christ the Savior, is born!\n \nSilent night, holy night, Son of God, love’s pure light\nRadiant beams from thy holy face, With the dawn of redeeming grace,\nJesus, Lord, at thy birth. Jesus, Lord, at thy birth."
+      },
+      {
+        "id": "hymn3",
+        "type": "hymn",
+        "title": "Hymn of Joy",
+        "star": true,
+        "number": 125,
+        "piece": "Joy to the World (vv. 1, 4)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "benediction",
+        "type": "plain",
+        "title": "Benediction",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "postlude",
+        "type": "plain",
+        "title": "The Postlude",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      }
+    ],
+    "notes": [
+      {
+        "for": "advent-wreath",
+        "label": "The Advent Wreath",
+        "text": "As we light the Advent candles, we remember God’s covenant faithfulness. Just as Israel watched in darkness for the promised Messiah, the Church today watches in hope for Christ’s return. The growing light reminds us that Jesus Christ, the Light of the World, has come to dispel the darkness of sin and will come again to make all things new."
+      },
+      {
+        "for": "children-meditation",
+        "label": "A Word for the Children",
+        "text": "Children are invited to come forward as we prepare our hearts to hear God’s Word."
+      },
+      {
+        "for": "tithes",
+        "label": "The Offering",
+        "text": "The entirety of our offering this evening will go to the Deacon’s Fund of First Presbyterian Church. This fund has been established to assist the under-resourced population in our community."
+      },
+      {
+        "for": "hymn3",
+        "label": "Joy to the World",
+        "text": "This powerful hymn, written by Isaac Watts in 1719, is a poetic interpretation of Psalm 98, celebrating the promised reign of Christ rather than a traditional manger scene. Tonight, following the celebration of the Lord’s Supper and the candlelight ceremony, we sing of the light and grace Christ brings to the whole world."
+      }
+    ],
+    "intro": null
+  },
+  "sermon": {
+    "title": "The Fullness of God",
+    "scripture": "",
+    "preacher": "Rev. Waring Porter",
+    "intro": [],
+    "points": [],
+    "missing": true,
+    "notes_lines_per_point": 3,
+    "blank_lines": 18
+  },
+  "inserts": [],
+  "layout": {
+    "pages": {
+      "p3": [
+        "gathering",
+        "greetings",
+        "advent-wreath",
+        "call-to-worship",
+        "hymn1"
+      ],
+      "p4": [
+        "word",
+        "ot-reading",
+        "hymn2",
+        "gospel-reading",
+        "invocation",
+        "children-meditation",
+        "tithes",
+        "offertory",
+        "dedication",
+        "song-meditation",
+        "sermon"
+      ],
+      "p5": [
+        "table",
+        "sacrament",
+        "invitation",
+        "confession",
+        "assurance",
+        "institution",
+        "partaking"
+      ],
+      "p6": [
+        "christ-candle",
+        "candlelight",
+        "silent-night",
+        "thanksgiving",
+        "sending",
+        "hymn3",
+        "benediction",
+        "postlude"
+      ]
+    },
+    "page_style": {},
+    "announcement_columns": null,
+    "notes": [],
+    "overrides": []
+  },
+  "copyedit": {
+    "changes": [
+      {
+        "where": "flowers.message, flowers.quote, flowers.reference, flowers.closing, flowers.signed",
+        "before": "None",
+        "after": "null",
+        "reason": "The placeholder text “None” means the field is empty. It would otherwise print as the word “None”."
+      }
+    ],
+    "flags": [
+      {
+        "where": "sermon",
+        "message": "Christmas Meditation “The Fullness of God” has no scripture reference in the document; scripture left blank (Gospel Reading is Luke 2:1–20)."
+      },
+      {
+        "where": "tithes",
+        "message": "Usher “Clark Carmichiel” — check spelling (Carmichael?)."
+      },
+      {
+        "where": "notes",
+        "message": "Margin note “A Word for the Children” matches no item title; attached to Children’s Christmas Meditation."
+      },
+      {
+        "where": "sermon",
+        "message": "No sermon notes this week; the notes page is a fill-in page."
+      },
+      {
+        "where": "date",
+        "message": "2026-12-24 is a Thursday (Christmas Eve), not a Sunday. Please confirm the bulletin date is intended for the Christmas Eve service."
+      },
+      {
+        "where": "date",
+        "message": "2026-12-24 is a Thursday (Christmas Eve), not a Sunday. Please confirm the bulletin date and whether this is a special-service bulletin."
+      },
+      {
+        "where": "serve",
+        "message": "All Those Who Serve roles are blank. Please confirm this is intended for the Christmas Eve service or supply the names."
+      },
+      {
+        "where": "calendar",
+        "message": "The church calendar is empty. Please confirm there are no events for the coming week (for example, Sunday, December 27)."
+      },
+      {
+        "where": "flowers.signed",
+        "message": "The flower dedication has no dedicator. “Given by members of the church” stands alone. Please confirm the wording."
+      }
+    ]
+  },
+  "welcome_custom": [
+    "Our Christmas Eve Candlelight service is a family-friendly celebration, and children of all ages are welcome! Nursery care will be available for children ages 3 and under. During the service, we will have a special “Word for the Children,” when children will be invited to come forward for a brief message. We encourage families to worship together as we celebrate the birth of our Savior!"
+  ],
+  "welcome_heading": "Merry Christmas!",
+  "welcome_text": [
+    "We are so glad you have chosen to spend this Christmas Eve worshiping with us! Whether this is your first time at FPC, a special part of your Christmas tradition, or you attend worship here regularly, we pray that you will be encouraged as we celebrate the birth of our Savior together.",
+    "We are especially grateful for the many college students who are helping lead us in worship tonight. May this evening of Scripture, song, and candlelight draw our hearts anew to the wonder and joy of Christ’s coming."
+  ],
+  "children_heading": "Children in Worship"
+}
