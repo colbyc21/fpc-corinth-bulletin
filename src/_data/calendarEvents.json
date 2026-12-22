@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T20:25:52+00:00",
+  "generated": "2026-12-22T14:28:35+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
     {
@@ -148,6 +148,16 @@
       "month": "December 2026",
       "weekday": "Thursday",
       "title": "No Children's Church",
+      "time": "",
+      "location": "",
+      "recurring": false
+    },
+    {
+      "date": "2027-01-01",
+      "label": "January 1",
+      "month": "January 2027",
+      "weekday": "Friday",
+      "title": "Mens Intensive 4 Registration Opens Online",
       "time": "",
       "location": "",
       "recurring": false
@@ -754,7 +764,14 @@
             "day": 25,
             "weekday": "Fri",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Church Office Closed",
+                "time": "",
+                "location": "",
+                "recurring": false
+              }
+            ]
           },
           {
             "date": "2026-12-26",
@@ -805,7 +822,14 @@
             "day": 1,
             "weekday": "Fri",
             "in_month": false,
-            "entries": []
+            "entries": [
+              {
+                "title": "Mens Intensive 4 Registration Opens Online",
+                "time": "",
+                "location": "",
+                "recurring": false
+              }
+            ]
           },
           {
             "date": "2027-01-02",
@@ -816,7 +840,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2026-12-0d20ad16.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2026-12-e405697c.pdf"
     },
     {
       "month": "2027-01",
@@ -865,7 +889,14 @@
             "day": 1,
             "weekday": "Fri",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Mens Intensive 4 Registration Opens Online",
+                "time": "",
+                "location": "",
+                "recurring": false
+              }
+            ]
           },
           {
             "date": "2027-01-02",
@@ -1249,7 +1280,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2027-01-1f7d7de8.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2027-01-7b3fb95a.pdf"
     },
     {
       "month": "2027-02",
