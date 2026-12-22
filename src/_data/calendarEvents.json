@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T14:28:35+00:00",
+  "generated": "2026-12-22T15:36:26+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
     {
@@ -193,6 +193,16 @@
       "recurring": true
     },
     {
+      "date": "2027-01-07",
+      "label": "January 7",
+      "month": "January 2027",
+      "weekday": "Thursday",
+      "title": "First Thursday",
+      "time": "12 pm",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
       "date": "2027-01-10",
       "label": "January 10",
       "month": "January 2027",
@@ -221,6 +231,26 @@
       "time": "",
       "location": "",
       "recurring": false
+    },
+    {
+      "date": "2027-01-12",
+      "label": "January 12",
+      "month": "January 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-01-13",
+      "label": "January 13",
+      "month": "January 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
     },
     {
       "date": "2027-01-13",
@@ -253,6 +283,26 @@
       "recurring": false
     },
     {
+      "date": "2027-01-19",
+      "label": "January 19",
+      "month": "January 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-01-20",
+      "label": "January 20",
+      "month": "January 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
       "date": "2027-01-20",
       "label": "January 20",
       "month": "January 2027",
@@ -270,6 +320,16 @@
       "title": "Youth House",
       "time": "",
       "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-01-21",
+      "label": "January 21",
+      "month": "January 2027",
+      "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
       "recurring": true
     },
     {
@@ -293,6 +353,26 @@
       "recurring": false
     },
     {
+      "date": "2027-01-26",
+      "label": "January 26",
+      "month": "January 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-01-27",
+      "label": "January 27",
+      "month": "January 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
       "date": "2027-01-27",
       "label": "January 27",
       "month": "January 2027",
@@ -309,6 +389,36 @@
       "weekday": "Wednesday",
       "title": "Youth House",
       "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-01-28",
+      "label": "January 28",
+      "month": "January 2027",
+      "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-02",
+      "label": "February 2",
+      "month": "February 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-03",
+      "label": "February 3",
+      "month": "February 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
       "location": "",
       "recurring": true
     },
@@ -331,6 +441,36 @@
       "time": "",
       "location": "",
       "recurring": true
+    },
+    {
+      "date": "2027-02-04",
+      "label": "February 4",
+      "month": "February 2027",
+      "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-04",
+      "label": "February 4",
+      "month": "February 2027",
+      "weekday": "Thursday",
+      "title": "First Thursday",
+      "time": "12 pm",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-04",
+      "label": "February 4",
+      "month": "February 2027",
+      "weekday": "Thursday",
+      "title": "\"Beholding Christ\" Nancy Guthrie Event",
+      "time": "7 pm",
+      "location": "Memphis, TN",
+      "recurring": false
     },
     {
       "date": "2027-02-06",
@@ -349,6 +489,26 @@
       "weekday": "Sunday",
       "title": "Session Meeting",
       "time": "5pm",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-09",
+      "label": "February 9",
+      "month": "February 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-10",
+      "label": "February 10",
+      "month": "February 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
       "location": "",
       "recurring": true
     },
@@ -387,6 +547,16 @@
       "label": "February 11",
       "month": "February 2027",
       "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-11",
+      "label": "February 11",
+      "month": "February 2027",
+      "weekday": "Thursday",
       "title": "Valentine's Banquet",
       "time": "",
       "location": "",
@@ -403,6 +573,26 @@
       "recurring": true
     },
     {
+      "date": "2027-02-16",
+      "label": "February 16",
+      "month": "February 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-17",
+      "label": "February 17",
+      "month": "February 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
       "date": "2027-02-17",
       "label": "February 17",
       "month": "February 2027",
@@ -420,6 +610,16 @@
       "title": "Youth House",
       "time": "",
       "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-18",
+      "label": "February 18",
+      "month": "February 2027",
+      "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
       "recurring": true
     },
     {
@@ -433,6 +633,26 @@
       "recurring": false
     },
     {
+      "date": "2027-02-23",
+      "label": "February 23",
+      "month": "February 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-24",
+      "label": "February 24",
+      "month": "February 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
       "date": "2027-02-24",
       "label": "February 24",
       "month": "February 2027",
@@ -450,6 +670,16 @@
       "title": "Youth House",
       "time": "",
       "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-02-25",
+      "label": "February 25",
+      "month": "February 2027",
+      "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
       "recurring": true
     },
     {
@@ -960,7 +1190,14 @@
             "day": 7,
             "weekday": "Thu",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "First Thursday",
+                "time": "12 pm",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-01-08",
@@ -1016,7 +1253,14 @@
             "day": 12,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-01-13",
@@ -1024,6 +1268,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1087,7 +1337,14 @@
             "day": 19,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-01-20",
@@ -1095,6 +1352,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1114,7 +1377,14 @@
             "day": 21,
             "weekday": "Thu",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-01-22",
@@ -1164,7 +1434,14 @@
             "day": 26,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-01-27",
@@ -1172,6 +1449,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1191,7 +1474,14 @@
             "day": 28,
             "weekday": "Thu",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-01-29",
@@ -1228,7 +1518,14 @@
             "day": 2,
             "weekday": "Tue",
             "in_month": false,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-03",
@@ -1236,6 +1533,12 @@
             "weekday": "Wed",
             "in_month": false,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1255,7 +1558,26 @@
             "day": 4,
             "weekday": "Thu",
             "in_month": false,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              },
+              {
+                "title": "First Thursday",
+                "time": "12 pm",
+                "location": "Youth House",
+                "recurring": true
+              },
+              {
+                "title": "\"Beholding Christ\" Nancy Guthrie Event",
+                "time": "7 pm",
+                "location": "Memphis, TN",
+                "recurring": false
+              }
+            ]
           },
           {
             "date": "2027-02-05",
@@ -1280,7 +1602,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2027-01-7b3fb95a.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2027-01-a7572b15.pdf"
     },
     {
       "month": "2027-02",
@@ -1308,7 +1630,14 @@
             "day": 2,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-03",
@@ -1316,6 +1645,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1335,7 +1670,26 @@
             "day": 4,
             "weekday": "Thu",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              },
+              {
+                "title": "First Thursday",
+                "time": "12 pm",
+                "location": "Youth House",
+                "recurring": true
+              },
+              {
+                "title": "\"Beholding Christ\" Nancy Guthrie Event",
+                "time": "7 pm",
+                "location": "Memphis, TN",
+                "recurring": false
+              }
+            ]
           },
           {
             "date": "2027-02-05",
@@ -1386,7 +1740,14 @@
             "day": 9,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-10",
@@ -1394,6 +1755,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1420,6 +1787,12 @@
             "weekday": "Thu",
             "in_month": true,
             "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              },
               {
                 "title": "Valentine's Banquet",
                 "time": "",
@@ -1470,7 +1843,14 @@
             "day": 16,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-17",
@@ -1478,6 +1858,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1497,7 +1883,14 @@
             "day": 18,
             "weekday": "Thu",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-19",
@@ -1541,7 +1934,14 @@
             "day": 23,
             "weekday": "Tue",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-24",
@@ -1549,6 +1949,12 @@
             "weekday": "Wed",
             "in_month": true,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1568,7 +1974,14 @@
             "day": 25,
             "weekday": "Thu",
             "in_month": true,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-02-26",
@@ -1612,7 +2025,14 @@
             "day": 2,
             "weekday": "Tue",
             "in_month": false,
-            "entries": []
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-03-03",
@@ -1620,6 +2040,12 @@
             "weekday": "Wed",
             "in_month": false,
             "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
               {
                 "title": "Kids Quest",
                 "time": "",
@@ -1639,7 +2065,20 @@
             "day": 4,
             "weekday": "Thu",
             "in_month": false,
-            "entries": []
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              },
+              {
+                "title": "First Thursday",
+                "time": "12 pm",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
           },
           {
             "date": "2027-03-05",
@@ -1657,7 +2096,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2027-02-461bd038.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2027-02-c2f86cfd.pdf"
     }
   ]
 }
