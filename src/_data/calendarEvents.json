@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:37:48+00:00",
+  "generated": "2026-12-23T16:24:32+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
     {
@@ -223,6 +223,16 @@
       "recurring": false
     },
     {
+      "date": "2027-01-10",
+      "label": "January 10",
+      "month": "January 2027",
+      "weekday": "Sunday",
+      "title": "Church Game Night",
+      "time": "5 pm",
+      "location": "",
+      "recurring": false
+    },
+    {
       "date": "2027-01-12",
       "label": "January 12",
       "month": "January 2027",
@@ -330,6 +340,16 @@
       "title": "Sunday Night Fellowship & Potluck Dinner",
       "time": "5:30 pm",
       "location": "Fellowship Hall",
+      "recurring": false
+    },
+    {
+      "date": "2027-01-24",
+      "label": "January 24",
+      "month": "January 2027",
+      "weekday": "Sunday",
+      "title": "Church Fellowship Night",
+      "time": "5:30 pm",
+      "location": "",
       "recurring": false
     },
     {
@@ -1242,6 +1262,12 @@
                 "time": "10:45",
                 "location": "",
                 "recurring": false
+              },
+              {
+                "title": "Church Game Night",
+                "time": "5 pm",
+                "location": "",
+                "recurring": false
               }
             ]
           },
@@ -1416,6 +1442,12 @@
                 "title": "Sunday Night Fellowship & Potluck Dinner",
                 "time": "5:30 pm",
                 "location": "Fellowship Hall",
+                "recurring": false
+              },
+              {
+                "title": "Church Fellowship Night",
+                "time": "5:30 pm",
+                "location": "",
                 "recurring": false
               },
               {
@@ -1606,7 +1638,7 @@
           }
         ]
       ],
-      "pdf": "/calendar/print/fpc-calendar-2027-01-ccc897fc.pdf"
+      "pdf": "/calendar/print/fpc-calendar-2027-01-90bf036a.pdf"
     },
     {
       "month": "2027-02",
