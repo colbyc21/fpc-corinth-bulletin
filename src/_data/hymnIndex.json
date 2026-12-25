@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-21T21:46:50+00:00",
+  "generated": "2026-12-25T15:10:36+00:00",
   "hymnal": "The Hymnal for Worship & Celebration",
   "hymnary_hymnal_url": "https://hymnary.org/hymnal/HWC1986",
-  "services": 48,
+  "services": 50,
   "since": "2026-01-25",
-  "through": "2026-12-24",
+  "through": "2027-01-03",
   "since_label": "January 25, 2026",
-  "through_label": "December 24, 2026",
+  "through_label": "January 3, 2027",
   "hymns": [
     {
       "number": "1",
@@ -160,13 +160,15 @@
     {
       "number": "25",
       "title": "Immortal, Invisible",
-      "as_printed": [],
+      "as_printed": [
+        "Immortal, Invisible (vv. 1–3)"
+      ],
       "tune": "ST. DENIO",
       "in_hymnal": true,
-      "times": 2,
+      "times": 3,
       "first": "2026-06-28",
-      "last": "2026-08-09",
-      "last_label": "August 9, 2026",
+      "last": "2027-01-03",
+      "last_label": "January 3, 2027",
       "dates": [
         {
           "date": "2026-06-28",
@@ -180,6 +182,13 @@
           "label": "August 9, 2026",
           "slot": "The Hymn / Congregational Response",
           "verses": "vv. 1–3, 4",
+          "parts": 2
+        },
+        {
+          "date": "2027-01-03",
+          "label": "January 3, 2027",
+          "slot": "The Hymn of Praise / Congregational Response",
+          "verses": null,
           "parts": 2
         }
       ],
@@ -512,6 +521,29 @@
       "url": "https://hymnary.org/hymn/HWC1986/89"
     },
     {
+      "number": "92",
+      "title": "Love divine, all loves excelling",
+      "as_printed": [
+        "Love Divine, All Loves Excelling"
+      ],
+      "tune": "BEECHER",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2027-01-03",
+      "last": "2027-01-03",
+      "last_label": "January 3, 2027",
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "label": "January 3, 2027",
+          "slot": "Hymn",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/92"
+    },
+    {
       "number": "97",
       "title": "All Hail the Power of Jesus’ Name",
       "as_printed": [],
@@ -735,6 +767,52 @@
         }
       ],
       "url": "https://hymnary.org/hymn/HWC1986/135"
+    },
+    {
+      "number": "136",
+      "title": "The first Noel, the angel did say",
+      "as_printed": [
+        "The First Noel (vv. 1–3)"
+      ],
+      "tune": "THE FIRST NOEL",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-27",
+      "last": "2026-12-27",
+      "last_label": "December 27, 2026",
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "label": "December 27, 2026",
+          "slot": "The Hymn of Praise / Congregational Response",
+          "verses": null,
+          "parts": 2
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/136"
+    },
+    {
+      "number": "138",
+      "title": "While shepherds kept their watching",
+      "as_printed": [
+        "Go, Tell It on the Mountain"
+      ],
+      "tune": "GO TELL IT",
+      "in_hymnal": true,
+      "times": 1,
+      "first": "2026-12-27",
+      "last": "2026-12-27",
+      "last_label": "December 27, 2026",
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "label": "December 27, 2026",
+          "slot": "Hymn",
+          "verses": null,
+          "parts": 1
+        }
+      ],
+      "url": "https://hymnary.org/hymn/HWC1986/138"
     },
     {
       "number": "145",

@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-27",
+  "kind": "sunday",
+  "liturgical_day": "First Sunday after Christmas",
+  "subtitle_override": null,
+  "special": {
+    "communion": false,
+    "canvass": false
+  },
+  "pew_bible_page": null,
+  "welcome_variant": "school_break",
+  "flowers": null,
+  "announcements": [
+    {
+      "title": "Year-End Giving",
+      "body": "Please note that the church office will be closed the week between Christmas and New Year’s Day. If you would like your contribution to be credited toward 2026 giving, you may place it in the mail slot on the church office door by the end of the day on December 31, or mail it so that it is postmarked no later than December 31. Thank you for your generous and faithful support. May the Lord bless you and your family as we celebrate the birth of our Savior and look forward to a new year of “Being Disciples & Making Disciples.”"
+    },
+    {
+      "title": "WM Bible Study",
+      "body": "“What a Royal Mess! 1–2 Kings” · Tuesday, January 12"
+    },
+    {
+      "title": "Men’s Intensive 4 (Jan. 21–March 4)",
+      "body": "A 7-week commitment to pre-read material and show up on 7 Thursdays at 6 to have 7 conversations with 7 other men you should know but may not. (Check the Friday email or church website for more information.) Registration opens January 1."
+    }
+  ],
+  "serve": {},
+  "staff": null,
+  "calendar": [
+    {
+      "date": "2027-01-01",
+      "items": [
+        "Mens Intensive 4 Registration Opens Online"
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "items": [
+        "Session Meeting, 5pm"
+      ]
+    }
+  ],
+  "liturgy": {
+    "items": [
+      {
+        "id": "gathering",
+        "type": "section",
+        "title": "Gathering",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "piano-prelude",
+        "type": "plain",
+        "title": "The Piano Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "greetings",
+        "type": "plain",
+        "title": "Greetings & Announcements",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "meditation",
+        "type": "scripture",
+        "title": "Call to Meditation",
+        "ref": "Genesis 1:1–4",
+        "text": "“In the beginning, God created the heavens and the earth. The earth was without form and void, and darkness was over the face of the deep. And the Spirit of God was hovering over the face of the waters. And God said, ‘Let there be light,’ and there was light. And God saw that the light was good. And God separated the light from the darkness.”",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "prelude",
+        "type": "plain",
+        "title": "The Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "introit",
+        "type": "music",
+        "title": "Choral Introit",
+        "piece": "Angels, from the Realms of Glory",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "call-to-worship",
+        "type": "responsive",
+        "title": "Call to Worship",
+        "star": true,
+        "ref": "Isaiah 60:1–3",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "Arise, shine, for your light has come, and the glory of the Lord rises upon you."
+          },
+          {
+            "who": "All",
+            "text": "See, darkness covers the earth and thick darkness is over the peoples, but the Lord rises upon you and his glory appears over you."
+          },
+          {
+            "who": "Leader",
+            "text": "Nations will come to your light, and kings to the brightness of your dawn."
+          },
+          {
+            "who": "All",
+            "text": "We gather today to worship Jesus Christ, the Light of the World, in whom the glory of God has been revealed!"
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn1",
+        "type": "hymn",
+        "title": "The Hymn of Praise",
+        "star": true,
+        "number": 136,
+        "piece": "The First Noel (vv. 1–3)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "invocation",
+        "type": "corporate",
+        "title": "Prayer of Invocation & The Lord’s Prayer",
+        "star": true,
+        "text": "Our Father, who art in heaven, hallowed be thy Name. Thy Kingdom come, thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we forgive our debtors. Lead us not into temptation, but deliver us from evil. For thine is the kingdom, the power, and the glory, forever. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "responsive-reading",
+        "type": "responsive",
+        "title": "Responsive Reading",
+        "star": true,
+        "ref": "Colossians 1:11–20",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "May you be strengthened with all power, according to his glorious might, for all endurance and patience with joy; giving thanks to the Father, who has qualified you to share in the inheritance of the saints in light."
+          },
+          {
+            "who": "All",
+            "text": "He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son, in whom we have redemption, the forgiveness of sins."
+          },
+          {
+            "who": "Leader",
+            "text": "He is the image of the invisible God, the firstborn of all creation. For by him all things were created, in heaven and on earth, visible and invisible, whether thrones or dominions or rulers or authorities,"
+          },
+          {
+            "who": "All",
+            "text": "all things were created through him and for him. And he is before all things, and in him all things hold together."
+          },
+          {
+            "who": "Leader",
+            "text": "And he is the head of the body, the church. He is the beginning, the firstborn from the dead, that in everything he might be preeminent."
+          },
+          {
+            "who": "All",
+            "text": "For in him all the fullness of God was pleased to dwell, and through him to reconcile to himself all things, whether on earth or in heaven, making peace by the blood of his cross."
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn2",
+        "type": "hymn",
+        "title": "Congregational Response",
+        "star": true,
+        "number": 136,
+        "piece": "The First Noel (vv. 4–5)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "confession",
+        "type": "corporate",
+        "title": "Corporate Prayer of Confession",
+        "text": "Almighty and gracious God, You are the Creator of all things, the source of all life and light. Yet we confess that we have often walked in darkness rather than in Your light. Though Your Son, Jesus Christ, is the image of the invisible God and the Lord over all creation, we have failed to give Him the place of honor and preeminence in our lives. We have loved the things of this world more than we have loved You, and we have reflected Your glory poorly in our thoughts, words, and actions. Forgive us, O Lord. Thank You for sending Your eternal Son into this world, that through Him we might receive redemption and the forgiveness of our sins. By Your Holy Spirit, renew our hearts, deepen our love for Christ, and teach us to walk as children of the light.",
+        "silent_confession": true,
+        "star": false,
+        "sub": false,
+        "lines": []
+      },
+      {
+        "id": "assurance",
+        "type": "scripture",
+        "title": "Assurance of Divine Pardon",
+        "ref": "Colossians 1:13–14",
+        "text": "“He has delivered us from the domain of darkness and transferred us to the kingdom of his beloved Son, in whom we have redemption, the forgiveness of sins.”",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "gloria-patri",
+        "type": "corporate",
+        "title": "Gloria Patri",
+        "star": true,
+        "text": "Glory be to the Father, and to the Son: and to the Holy Ghost; As it was in the beginning, is now, and ever shall be: world without end. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "word",
+        "type": "section",
+        "title": "Word",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "tithes",
+        "type": "plain",
+        "title": "The Giving of Tithes and Offerings",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "anthem",
+        "type": "music",
+        "title": "Choral Anthem",
+        "piece": "Jesus Is Born",
+        "credit": "Lloyd Larson",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "doxology",
+        "type": "corporate",
+        "title": "The Doxology and Prayer of Dedication",
+        "star": true,
+        "text": "Praise God, from whom all blessings flow; Praise Him, all creatures here below; Praise Him above, ye heavenly host; Praise Father, Son, and Holy Ghost. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "children-word",
+        "type": "speaker",
+        "title": "A Word for the Children",
+        "name": "Brian Thomas",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "reading",
+        "type": "reading",
+        "title": "Scripture Reading",
+        "ref": "John 1:1–14",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "response",
+        "type": "responsive",
+        "title": "Scripture Response",
+        "ref": "Isaiah 40:6b, 8",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "All flesh is grass, and all its beauty is like the flower of the field;"
+          },
+          {
+            "who": "All",
+            "text": "The grass withers, the flower fades, but the Word of our God will stand forever. Amen."
+          }
+        ],
+        "star": false,
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "sermon",
+        "type": "sermon",
+        "title": "Sermon",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "commitment",
+        "type": "plain",
+        "title": "Prayer of Commitment",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sending",
+        "type": "section",
+        "title": "Sending",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "hymn3",
+        "type": "hymn",
+        "title": "Hymn",
+        "star": true,
+        "number": 138,
+        "piece": "Go, Tell It on the Mountain",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "benediction",
+        "type": "plain",
+        "title": "Benediction",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "choral-benediction",
+        "type": "music",
+        "title": "Choral Benediction",
+        "star": true,
+        "piece": "Amen, Joy to the World, Amen",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "postlude",
+        "type": "plain",
+        "title": "Postlude",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      }
+    ],
+    "notes": [
+      {
+        "for": "call-to-worship",
+        "label": "Call to Worship",
+        "text": "We are summoned to worship by God’s word, calling His people into His presence to honor Him in spirit and truth, opening a sacred conversation that unfolds throughout the service. We sing in response to God’s call to worship, which is a reminder that worship is at God’s initiative, not ours."
+      },
+      {
+        "for": "hymn1",
+        "label": "The First Noel",
+        "text": "This beloved English Christmas carol dates back to the 17th or 18th century. The word Noel comes from the French word for Christmas. The hymn recounts the announcement of Christ’s birth to the shepherds and the visit of the wise men. As we sing, we celebrate the good news that the eternal Son of God has entered our world. The One who is the Creator of all things has come to dwell among us, bringing the light of salvation to a world in darkness."
+      },
+      {
+        "for": "confession",
+        "label": "Corporate Confession",
+        "text": "God graciously reveals His holiness, and His people respond with humble confession, trusting His promise of forgiveness in Christ."
+      },
+      {
+        "for": "children-word",
+        "label": "A Word for the Children",
+        "text": "Children are invited to come forward as we prepare our hearts to hear God’s Word."
+      },
+      {
+        "for": "benediction",
+        "label": "Benediction",
+        "text": "God’s people are blessed by the Lord and sent forth into the world, bearing the hope, peace, and light of the Gospel. The benediction reminds us that God does not simply meet with us when we gather for worship; He goes with us as we are sent into the world. Having beheld the glory of Christ, the Word made flesh, we leave worship not merely having celebrated the good news of Christ’s coming, but called to reflect His light and bear witness to His grace and truth in our homes, workplaces, and community."
+      }
+    ],
+    "intro": null
+  },
+  "sermon": {
+    "title": "We Have Seen His Glory",
+    "scripture": "John 1:1–14",
+    "preacher": "Rev. Waring Porter",
+    "intro": [
+      "Have you ever been in the mountains and watched the sun rise from complete darkness? At first, it was just a faint glow along the horizon. Then the sky begins changing colors, and the layers of mountains that had been hidden in darkness start coming into view. Before long, the sun was rising above the mountains, lighting up the entire landscape. It is remarkable how something can be so beautiful, so magnificent, and so present, and yet remain completely hidden until the light shines upon it.",
+      "One of the great themes of Scripture is that we live in a world covered in darkness, and we desperately need the light of God to shine upon us — the light of God’s presence, God’s truth, and God’s salvation. We read in John 1 how the light of Jesus shines through the darkest corners of the world. John helps us understand this by showing us three things about Jesus in this passage."
+    ],
+    "points": [
+      {
+        "heading": "I. The Light That Has Always Shone",
+        "ref": "vv. 1–5"
+      },
+      {
+        "heading": "II. The Light Who Came Into Our Darkness",
+        "ref": "vv. 6–11"
+      },
+      {
+        "heading": "III. The Light Who Changes Us",
+        "ref": "vv. 12–14"
+      }
+    ],
+    "missing": false,
+    "notes_lines_per_point": 3,
+    "blank_lines": 18
+  },
+  "inserts": [],
+  "layout": {
+    "pages": {
+      "p3": [
+        "gathering",
+        "piano-prelude",
+        "greetings",
+        "meditation",
+        "prelude",
+        "introit",
+        "call-to-worship",
+        "hymn1"
+      ],
+      "p4": [
+        "invocation",
+        "responsive-reading",
+        "hymn2"
+      ],
+      "p5": [
+        "confession",
+        "assurance",
+        "gloria-patri",
+        "word",
+        "tithes",
+        "anthem",
+        "doxology",
+        "children-word"
+      ],
+      "p6": [
+        "reading",
+        "response",
+        "sermon",
+        "commitment",
+        "sending",
+        "hymn3",
+        "benediction",
+        "choral-benediction",
+        "postlude"
+      ]
+    },
+    "page_style": {},
+    "announcement_columns": null,
+    "notes": [],
+    "overrides": []
+  },
+  "copyedit": {
+    "changes": [],
+    "flags": [
+      {
+        "where": "hymn1, hymn2",
+        "message": "Both hymns are #136 “The First Noel” with different verses (vv. 1–3 and vv. 4–5); the verse ranges were put in `piece` since there is no verse field. The First Noel margin note is attached to hymn1."
+      },
+      {
+        "where": "children-word",
+        "message": "“A Word for the Children” (Brian Thomas) replaces the usual Children’s Church dismissal this week; given id children-word as a speaker item with no role."
+      },
+      {
+        "where": "liturgy.hymn3",
+        "message": "#138 is “While shepherds kept their watching” in the hymnal; the liturgy says “Go, Tell It on the Mountain”."
+      },
+      {
+        "where": "pew_bible_page",
+        "message": "No Pew Bible page known for John 1:1–14; page omitted."
+      }
+    ]
+  },
+  "welcome_custom": null,
+  "welcome_heading": null,
+  "welcome_text": null,
+  "children_heading": null
+}
