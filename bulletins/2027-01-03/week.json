@@ -1,0 +1,625 @@
+{
+  "date": "2027-01-03",
+  "kind": "sunday",
+  "liturgical_day": "Second Sunday after Christmas",
+  "subtitle_override": null,
+  "special": {
+    "communion": false,
+    "canvass": false
+  },
+  "pew_bible_page": 401,
+  "welcome_variant": "school_break",
+  "flowers": {
+    "given": "to the glory of God.",
+    "message": null,
+    "quote": null,
+    "reference": null,
+    "closing": null,
+    "signed": "Johnny & Jill Taylor"
+  },
+  "announcements": [
+    {
+      "title": "Men’s Intensive 4",
+      "body": "Men’s Intensive 4 (Thursday, January 21–Thursday, March 4) is a 7-week commitment to pre-read material and show up on 7 Thursdays at 6 to have 7 conversations with 7 other men you should know but may not. (Check the Friday email or the church website for more information.)"
+    },
+    {
+      "title": "Women’s Bible Study",
+      "body": "“What a Royal Mess! 1–2 Kings,” Tuesday, January 12."
+    }
+  ],
+  "serve": {
+    "assisting_elder": "Micah Monaghan",
+    "greeters": "Gregg Parker",
+    "ushers": "Robert Williams, Ben Albarracin, John Windsor, & Tanner Whitaker",
+    "acolytes": "Kathryn Moore & Julianne Whittington",
+    "nursery": "Laura Kate Carmichiel, Kim Pratt, BJ Mazurkiewicz, Suzanne Davis, Terre Smith, Leslie Fisher, & Lauren Butler",
+    "circle_of_prayer": "Malechi Doren & Jack Griffith",
+    "av_engineer": "Russell Smith"
+  },
+  "staff": null,
+  "calendar": [
+    {
+      "date": "2027-01-03",
+      "items": [
+        "Session Meeting, 5 p.m."
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "items": [
+        "Kids Quest",
+        "Youth House"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "items": [
+        "First Thursday, noon"
+      ]
+    },
+    {
+      "date": "2027-01-10",
+      "items": [
+        "Deacons’ Meeting, 8 a.m.",
+        "Officer Installation, 10:45 a.m.",
+        "Church Game Night, 5 p.m., Fellowship Hall"
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "items": [
+        "Women’s Bible Study, “What a Royal Mess! 1–2 Kings,” 8 a.m., Youth House"
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "items": [
+        "Men’s Intensive 4 Begins"
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "items": [
+        "Church Fellowship Night, 5:30 p.m., Fellowship Hall"
+      ]
+    }
+  ],
+  "liturgy": {
+    "items": [
+      {
+        "id": "gathering",
+        "type": "section",
+        "title": "Gathering",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "piano-prelude",
+        "type": "plain",
+        "title": "The Piano Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "greetings",
+        "type": "plain",
+        "title": "Greetings & Announcements",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "meditation",
+        "type": "scripture",
+        "title": "Call to Meditation",
+        "ref": "Psalm 145:5",
+        "text": "“They speak of the glorious splendor of your majesty, and I will meditate on your wonderful works.”",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "prelude",
+        "type": "plain",
+        "title": "The Prelude",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "introit",
+        "type": "music",
+        "title": "Choral Introit",
+        "piece": "As We Gather",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "call-to-worship",
+        "type": "responsive",
+        "title": "Call to Worship",
+        "star": true,
+        "ref": "Psalm 15:1–5",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "O LORD, who shall sojourn in your tent? Who shall dwell on your holy hill?"
+          },
+          {
+            "who": "All",
+            "text": "He who walks blamelessly and does what is right and speaks truth in his heart."
+          },
+          {
+            "who": "Leader",
+            "text": "Who does not slander with his tongue and does no evil to his neighbor."
+          },
+          {
+            "who": "All",
+            "text": "Who honors those who fear the LORD and keeps his word even when it hurts."
+          },
+          {
+            "who": "Leader",
+            "text": "He who does not put out his money at interest and does not take a bribe against the innocent."
+          },
+          {
+            "who": "All",
+            "text": "He who does these things shall never be moved."
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn1",
+        "type": "hymn",
+        "title": "The Hymn of Praise",
+        "star": true,
+        "number": 25,
+        "piece": "Immortal, Invisible (vv. 1–3)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "invocation",
+        "type": "corporate",
+        "title": "Prayer of Invocation & The Lord’s Prayer",
+        "star": true,
+        "text": "Our Father, who art in heaven, hallowed be thy Name. Thy Kingdom come, thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our debts, as we forgive our debtors. Lead us not into temptation, but deliver us from evil. For thine is the kingdom, the power, and the glory, forever. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "responsive-reading",
+        "type": "responsive",
+        "title": "Responsive Reading",
+        "star": true,
+        "ref": "Ephesians 1:3–12",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavenly places,"
+          },
+          {
+            "who": "All",
+            "text": "Even as he chose us in him before the foundation of the world, that we should be holy and blameless before him."
+          },
+          {
+            "who": "Leader",
+            "text": "In love he predestined us for adoption to himself as sons through Jesus Christ, according to the purpose of his will, to the praise of his glorious grace, with which he has blessed us in the Beloved."
+          },
+          {
+            "who": "All",
+            "text": "In him we have redemption through his blood, the forgiveness of our trespasses,"
+          },
+          {
+            "who": "Leader",
+            "text": "according to the riches of his grace, which he lavished upon us, in all wisdom and insight making known to us the mystery of his will, according to his purpose, which he set forth in Christ as a plan for the fullness of time, to unite all things in him, things in heaven and things on Earth."
+          },
+          {
+            "who": "All",
+            "text": "In him we have obtained an inheritance, having been predestined according to the purpose of him who works all things according to the counsel of his will,"
+          },
+          {
+            "who": "Leader",
+            "text": "So that we who were the first to hope in Christ might be to the praise of his glory."
+          }
+        ],
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "hymn2",
+        "type": "hymn",
+        "title": "Congregational Response",
+        "star": true,
+        "number": 25,
+        "piece": "Immortal, Invisible (v. 4)",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "confession",
+        "type": "corporate",
+        "title": "Corporate Prayer of Confession",
+        "text": "Gracious Heavenly Father, You have called us to love You with all our heart, soul, mind, and strength, and to love our neighbors as ourselves. Yet we confess that we often fall short of this calling. Forgive our selfishness, our pride, and our tendency to put our own interests ahead of the needs of others. Forgive us for overlooking those who are struggling, withholding compassion, and failing to love our neighbors as You have loved us. Too often, our lives contradict the faith we profess. Thank You that Your grace is greater than our sin and that, through Jesus Christ, we have forgiveness and new life. By Your Holy Spirit, renew our hearts, deepen our love, and make us a people whose lives reflect the grace we have received. For the sake of Your glory and the witness of Your church, we pray in Jesus’ name.",
+        "silent_confession": true,
+        "star": false,
+        "sub": false,
+        "lines": []
+      },
+      {
+        "id": "assurance",
+        "type": "scripture",
+        "title": "Assurance of Divine Pardon",
+        "ref": "Ephesians 2:8–10",
+        "text": "“For it is by grace you have been saved, through faith, and this is not from yourselves, it is the gift of God, not by works, so that no one can boast. For we are God’s handiwork, created in Christ Jesus to do good works, which God prepared in advance for us to do.”",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "gloria-patri",
+        "type": "corporate",
+        "title": "Gloria Patri",
+        "star": true,
+        "text": "Glory be to the Father, and to the Son: and to the Holy Ghost; As it was in the beginning, is now, and ever shall be: world without end. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "word",
+        "type": "section",
+        "title": "Word",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "missionary",
+        "type": "speaker",
+        "title": "Monthly Missionary Focus",
+        "name": "Steve Blair",
+        "role": "Missions Committee Member",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "tithes",
+        "type": "plain",
+        "title": "The Giving of Tithes and Offerings",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "anthem",
+        "type": "music",
+        "title": "Choral Anthem",
+        "piece": "The Memory of Christmas",
+        "credit": "David Davenport, Lloyd Larson; Solo, Jan Pike",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "doxology",
+        "type": "corporate",
+        "title": "The Doxology and Prayer of Dedication",
+        "star": true,
+        "text": "Praise God, from whom all blessings flow; Praise Him, all creatures here below; Praise Him above, ye heavenly host; Praise Father, Son, and Holy Ghost. Amen.",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "children-word",
+        "type": "speaker",
+        "title": "A Word for the Children",
+        "name": "John James",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "reading",
+        "type": "reading",
+        "title": "Scripture Reading",
+        "ref": "Nehemiah 5",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "response",
+        "type": "responsive",
+        "title": "Scripture Response",
+        "ref": "Psalm 119:12, 16",
+        "lines": [
+          {
+            "who": "Leader",
+            "text": "This is the Word of God"
+          },
+          {
+            "who": "All",
+            "text": "“Blessed are you, O Lord; teach me your statutes. I will delight in your statutes; I will not forget your Word.”"
+          }
+        ],
+        "star": false,
+        "sub": false,
+        "silent_confession": false
+      },
+      {
+        "id": "sermon",
+        "type": "sermon",
+        "title": "Sermon",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "commitment",
+        "type": "plain",
+        "title": "Prayer of Commitment",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "sending",
+        "type": "section",
+        "title": "Sending",
+        "star": false,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "hymn3",
+        "type": "hymn",
+        "title": "Hymn",
+        "star": true,
+        "number": 92,
+        "piece": "Love Divine, All Loves Excelling",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "benediction",
+        "type": "plain",
+        "title": "Benediction",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "choral-benediction",
+        "type": "music",
+        "title": "Choral Benediction",
+        "star": true,
+        "piece": "Threefold Amen",
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      },
+      {
+        "id": "postlude",
+        "type": "plain",
+        "title": "Postlude",
+        "star": true,
+        "sub": false,
+        "lines": [],
+        "silent_confession": false
+      }
+    ],
+    "notes": [
+      {
+        "for": "prelude",
+        "label": "Prelude",
+        "text": "The prelude provides a quiet moment to prepare for worship. As the music begins, we are encouraged to calm our hearts, focus our minds, and enter reverently into God’s presence."
+      },
+      {
+        "for": "call-to-worship",
+        "label": "Call to Worship",
+        "text": "We are summoned to worship by God’s word, calling His people into His presence to honor Him in spirit and truth, opening a sacred conversation that unfolds throughout the service. We sing in response to God’s call to worship, which is a reminder that worship is at God’s initiative, not ours."
+      },
+      {
+        "for": "confession",
+        "label": "Corporate Confession",
+        "text": "God graciously reveals His holiness, and His people respond with humble confession, trusting His promise of forgiveness in Christ."
+      },
+      {
+        "for": "assurance",
+        "label": "Assurance of Pardon",
+        "text": "After confessing our sins, we hear God’s promise of forgiveness, reminding us that the good news of Jesus Christ meets our confession with grace. We are reminded that true repentance is always answered by God’s faithful forgiveness, and Christ’s saving work is greater than our sin."
+      },
+      {
+        "for": "children-word",
+        "label": "A Word for the Children",
+        "text": "Children are invited to come forward as we prepare our hearts to hear God’s Word."
+      },
+      {
+        "for": "benediction",
+        "label": "Benediction",
+        "text": "God’s people are blessed by the Lord and sent forth into the world, bearing with them the hope and peace of the Gospel. This should remind us that God doesn’t just meet with us when we gather, but He goes with us as we scatter. As we continue our worship, we do so as people sent to our community for reconciliation, bearing witness to the good news of the gospel."
+      }
+    ],
+    "intro": null
+  },
+  "sermon": {
+    "title": "Spiritual Renewal: The Heart of Spiritual Renewal",
+    "scripture": "Nehemiah 5",
+    "preacher": "Rev. Waring Porter",
+    "intro": [
+      "Nehemiah has returned to Jerusalem with a burden to rebuild the city walls. By the end of chapter 4, things are progressing — the wall is being rebuilt, the people are working together, and the mission is progressing despite considerable opposition.",
+      "As we come to chapter 5, we discover something unexpected. The greatest threat to the work of God is not coming from outside the walls. It is coming from within the community itself. While the people of God were working together to rebuild the walls of Jerusalem, they were failing to care for one another. The people are crying out because they are being mistreated and exploited by their own brothers and sisters. The walls were going up, but something was terribly wrong within the community. Nehemiah understood that God’s people cannot faithfully pursue His mission while tolerating injustice, exploitation, and selfishness among themselves. Something had to change.",
+      "We are going to look at three things this passage teaches us about the heart of spiritual renewal."
+    ],
+    "points": [
+      {
+        "heading": "I. Recognize the Sin",
+        "ref": "vv. 1–5"
+      },
+      {
+        "heading": "II. Repent of the Sin",
+        "ref": "vv. 6–13"
+      },
+      {
+        "heading": "III. Reflect the Savior",
+        "ref": "vv. 14–19"
+      }
+    ],
+    "missing": false,
+    "notes_lines_per_point": 3,
+    "blank_lines": 18
+  },
+  "inserts": [],
+  "layout": {
+    "pages": {
+      "p3": [
+        "gathering",
+        "piano-prelude",
+        "greetings",
+        "meditation",
+        "prelude",
+        "introit",
+        "call-to-worship",
+        "hymn1"
+      ],
+      "p4": [
+        "invocation",
+        "responsive-reading",
+        "hymn2"
+      ],
+      "p5": [
+        "confession",
+        "assurance",
+        "gloria-patri",
+        "word",
+        "missionary",
+        "tithes",
+        "anthem",
+        "doxology",
+        "children-word"
+      ],
+      "p6": [
+        "reading",
+        "response",
+        "sermon",
+        "commitment",
+        "sending",
+        "hymn3",
+        "benediction",
+        "choral-benediction",
+        "postlude"
+      ]
+    },
+    "page_style": {
+      "p4": {
+        "spread": false,
+        "row_gap": "5ex"
+      }
+    },
+    "announcement_columns": null,
+    "notes": [],
+    "overrides": []
+  },
+  "copyedit": {
+    "changes": [
+      {
+        "where": "flowers.message",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text; no personal message."
+      },
+      {
+        "where": "flowers.quote",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text; no quote."
+      },
+      {
+        "where": "flowers.reference",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text; no reference."
+      },
+      {
+        "where": "flowers.closing",
+        "before": "None",
+        "after": "null",
+        "reason": "Placeholder text; no closing."
+      }
+    ],
+    "flags": [
+      {
+        "where": "anthem",
+        "message": "Document lists “Anthem … Solo, Jan Pike” with David Davenport, Lloyd Larson; soloist placed in credit after composers — confirm wording and whether title should be “Choral Anthem” for a solo."
+      },
+      {
+        "where": "hymn1 / hymn2",
+        "message": "Hymn #25 is split: vv. 1–3 as The Hymn of Praise, v. 4 as Congregational Response; verse ranges placed in piece."
+      },
+      {
+        "where": "sermon",
+        "message": "Sermon Notes ends with a Resources line (Matthew Henry; Derek Kidner; Jacob M. Myers) that has no field; omitted."
+      },
+      {
+        "where": "pew_bible_page",
+        "message": "No Pew Bible page known for Nehemiah 5; page omitted."
+      },
+      {
+        "where": "serve.childrens_church",
+        "message": "Children’s Church is blank; confirm whether it meets this week and who leads it."
+      },
+      {
+        "where": "announcements[0].body",
+        "message": "“at 6” has no a.m./p.m.; presumably 6 p.m., please confirm."
+      },
+      {
+        "where": "announcements[1].body",
+        "message": "The announcement is only a title and date, with no time or place. The calendar lists 8 a.m., Youth House; consider adding these to the announcement."
+      },
+      {
+        "where": "calendar[4]",
+        "message": "January 12 falls outside the week after the Sunday; confirm that it should be listed."
+      },
+      {
+        "where": "calendar[5]",
+        "message": "January 21 falls outside the week after the Sunday; confirm that it should be listed."
+      },
+      {
+        "where": "calendar[6]",
+        "message": "January 24 falls outside the week after the Sunday; confirm that it should be listed."
+      }
+    ]
+  },
+  "welcome_custom": null,
+  "welcome_heading": null,
+  "welcome_text": null,
+  "children_heading": null
+}
