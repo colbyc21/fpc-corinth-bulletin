@@ -1,157 +1,7 @@
 {
-  "generated": "2026-12-23T16:24:32+00:00",
+  "generated": "2027-01-01T06:10:08+00:00",
   "subscribe_url": "https://bulletin.fpccorinth.org/calendar.ics",
   "events": [
-    {
-      "date": "2026-12-02",
-      "label": "December 2",
-      "month": "December 2026",
-      "weekday": "Wednesday",
-      "title": "Kids Quest",
-      "time": "",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-02",
-      "label": "December 2",
-      "month": "December 2026",
-      "weekday": "Wednesday",
-      "title": "Youth House",
-      "time": "",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-03",
-      "label": "December 3",
-      "month": "December 2026",
-      "weekday": "Thursday",
-      "title": "First Thursday Cookie Swap",
-      "time": "12:00 pm",
-      "location": "",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-06",
-      "label": "December 6",
-      "month": "December 2026",
-      "weekday": "Sunday",
-      "title": "Family Gingerbread House Decorating",
-      "time": "4:00 pm",
-      "location": "",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-06",
-      "label": "December 6",
-      "month": "December 2026",
-      "weekday": "Sunday",
-      "title": "Session Meeting",
-      "time": "5pm",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-09",
-      "label": "December 9",
-      "month": "December 2026",
-      "weekday": "Wednesday",
-      "title": "Kids Quest",
-      "time": "",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-09",
-      "label": "December 9",
-      "month": "December 2026",
-      "weekday": "Wednesday",
-      "title": "Youth House",
-      "time": "",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-10",
-      "label": "December 10",
-      "month": "December 2026",
-      "weekday": "Thursday",
-      "title": "WM Book Club- \"Tap Code\"",
-      "time": "5 pm",
-      "location": "",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-13",
-      "label": "December 13",
-      "month": "December 2026",
-      "weekday": "Sunday",
-      "title": "Deacons’ Meeting",
-      "time": "8am",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-15",
-      "label": "December 15",
-      "month": "December 2026",
-      "weekday": "Tuesday",
-      "title": "1st Grade Ornament Swap",
-      "time": "5:30 pm",
-      "location": "Fellowship Hall",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-16",
-      "label": "December 16",
-      "month": "December 2026",
-      "weekday": "Wednesday",
-      "title": "Kids Quest",
-      "time": "",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-16",
-      "label": "December 16",
-      "month": "December 2026",
-      "weekday": "Wednesday",
-      "title": "Youth House",
-      "time": "",
-      "location": "",
-      "recurring": true
-    },
-    {
-      "date": "2026-12-18",
-      "label": "December 18",
-      "month": "December 2026",
-      "weekday": "Friday",
-      "title": "College Student Lunch",
-      "time": "12 pm",
-      "location": "Pizza Grocery",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-24",
-      "label": "December 24",
-      "month": "December 2026",
-      "weekday": "Thursday",
-      "title": "Candle Light Service",
-      "time": "4:30 p.m.",
-      "location": "Sanctuary",
-      "recurring": false
-    },
-    {
-      "date": "2026-12-24",
-      "label": "December 24",
-      "month": "December 2026",
-      "weekday": "Thursday",
-      "title": "No Children's Church",
-      "time": "",
-      "location": "",
-      "recurring": false
-    },
     {
       "date": "2027-01-01",
       "label": "January 1",
@@ -721,387 +571,269 @@
       "time": "",
       "location": "",
       "recurring": false
+    },
+    {
+      "date": "2027-03-02",
+      "label": "March 2",
+      "month": "March 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-03",
+      "label": "March 3",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-03",
+      "label": "March 3",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Kids Quest",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-03",
+      "label": "March 3",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Youth House",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-04",
+      "label": "March 4",
+      "month": "March 2027",
+      "weekday": "Thursday",
+      "title": "Men's Intensive",
+      "time": "6 am",
+      "location": "Refreshments",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-04",
+      "label": "March 4",
+      "month": "March 2027",
+      "weekday": "Thursday",
+      "title": "First Thursday",
+      "time": "12 pm",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-07",
+      "label": "March 7",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "FPC Game Night- Trivia and Mahjong",
+      "time": "4 pm-6 pm",
+      "location": "Fellowship Hall",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-07",
+      "label": "March 7",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "Trivia & Mahjong",
+      "time": "4 pm-6 pm",
+      "location": "Fellowship Hall",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-07",
+      "label": "March 7",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "Session Meeting",
+      "time": "5pm",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-10",
+      "label": "March 10",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Kids Quest",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-10",
+      "label": "March 10",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Youth House",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-14",
+      "label": "March 14",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "Deacons’ Meeting",
+      "time": "8am",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-17",
+      "label": "March 17",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Kids Quest",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-17",
+      "label": "March 17",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Youth House",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-21",
+      "label": "March 21",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "Sunday Night Fellowship & Potluck Dinner",
+      "time": "5:30 pm",
+      "location": "Fellowship Hall",
+      "recurring": false
+    },
+    {
+      "date": "2027-03-23",
+      "label": "March 23",
+      "month": "March 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-24",
+      "label": "March 24",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-24",
+      "label": "March 24",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Kids Quest",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-24",
+      "label": "March 24",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Youth House",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-25",
+      "label": "March 25",
+      "month": "March 2027",
+      "weekday": "Thursday",
+      "title": "(Maundy Thursday)",
+      "time": "",
+      "location": "",
+      "recurring": false
+    },
+    {
+      "date": "2027-03-28",
+      "label": "March 28",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "Easter Sunday (sunrise service and worship)",
+      "time": "",
+      "location": "",
+      "recurring": false
+    },
+    {
+      "date": "2027-03-28",
+      "label": "March 28",
+      "month": "March 2027",
+      "weekday": "Sunday",
+      "title": "Communion",
+      "time": "",
+      "location": "",
+      "recurring": false
+    },
+    {
+      "date": "2027-03-30",
+      "label": "March 30",
+      "month": "March 2027",
+      "weekday": "Tuesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "8 am",
+      "location": "Youth House",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-31",
+      "label": "March 31",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+      "time": "6 pm",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-31",
+      "label": "March 31",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Kids Quest",
+      "time": "",
+      "location": "",
+      "recurring": true
+    },
+    {
+      "date": "2027-03-31",
+      "label": "March 31",
+      "month": "March 2027",
+      "weekday": "Wednesday",
+      "title": "Youth House",
+      "time": "",
+      "location": "",
+      "recurring": true
     }
   ],
   "months": [
-    {
-      "month": "2026-12",
-      "label": "December 2026",
-      "prev_label": "November",
-      "next_label": "January",
-      "weeks": [
-        [
-          {
-            "date": "2026-11-29",
-            "day": 29,
-            "weekday": "Sun",
-            "in_month": false,
-            "entries": []
-          },
-          {
-            "date": "2026-11-30",
-            "day": 30,
-            "weekday": "Mon",
-            "in_month": false,
-            "entries": []
-          },
-          {
-            "date": "2026-12-01",
-            "day": 1,
-            "weekday": "Tue",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-02",
-            "day": 2,
-            "weekday": "Wed",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Kids Quest",
-                "time": "",
-                "location": "",
-                "recurring": true
-              },
-              {
-                "title": "Youth House",
-                "time": "",
-                "location": "",
-                "recurring": true
-              }
-            ]
-          },
-          {
-            "date": "2026-12-03",
-            "day": 3,
-            "weekday": "Thu",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "First Thursday Cookie Swap",
-                "time": "12:00 pm",
-                "location": "",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2026-12-04",
-            "day": 4,
-            "weekday": "Fri",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-05",
-            "day": 5,
-            "weekday": "Sat",
-            "in_month": true,
-            "entries": []
-          }
-        ],
-        [
-          {
-            "date": "2026-12-06",
-            "day": 6,
-            "weekday": "Sun",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Family Gingerbread House Decorating",
-                "time": "4:00 pm",
-                "location": "",
-                "recurring": false
-              },
-              {
-                "title": "Session Meeting",
-                "time": "5pm",
-                "location": "",
-                "recurring": true
-              }
-            ]
-          },
-          {
-            "date": "2026-12-07",
-            "day": 7,
-            "weekday": "Mon",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-08",
-            "day": 8,
-            "weekday": "Tue",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-09",
-            "day": 9,
-            "weekday": "Wed",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Kids Quest",
-                "time": "",
-                "location": "",
-                "recurring": true
-              },
-              {
-                "title": "Youth House",
-                "time": "",
-                "location": "",
-                "recurring": true
-              }
-            ]
-          },
-          {
-            "date": "2026-12-10",
-            "day": 10,
-            "weekday": "Thu",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "WM Book Club- \"Tap Code\"",
-                "time": "5 pm",
-                "location": "",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2026-12-11",
-            "day": 11,
-            "weekday": "Fri",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-12",
-            "day": 12,
-            "weekday": "Sat",
-            "in_month": true,
-            "entries": []
-          }
-        ],
-        [
-          {
-            "date": "2026-12-13",
-            "day": 13,
-            "weekday": "Sun",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Deacons’ Meeting",
-                "time": "8am",
-                "location": "",
-                "recurring": true
-              }
-            ]
-          },
-          {
-            "date": "2026-12-14",
-            "day": 14,
-            "weekday": "Mon",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-15",
-            "day": 15,
-            "weekday": "Tue",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "1st Grade Ornament Swap",
-                "time": "5:30 pm",
-                "location": "Fellowship Hall",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2026-12-16",
-            "day": 16,
-            "weekday": "Wed",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Kids Quest",
-                "time": "",
-                "location": "",
-                "recurring": true
-              },
-              {
-                "title": "Youth House",
-                "time": "",
-                "location": "",
-                "recurring": true
-              }
-            ]
-          },
-          {
-            "date": "2026-12-17",
-            "day": 17,
-            "weekday": "Thu",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-18",
-            "day": 18,
-            "weekday": "Fri",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "College Student Lunch",
-                "time": "12 pm",
-                "location": "Pizza Grocery",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2026-12-19",
-            "day": 19,
-            "weekday": "Sat",
-            "in_month": true,
-            "entries": []
-          }
-        ],
-        [
-          {
-            "date": "2026-12-20",
-            "day": 20,
-            "weekday": "Sun",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-21",
-            "day": 21,
-            "weekday": "Mon",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-22",
-            "day": 22,
-            "weekday": "Tue",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-23",
-            "day": 23,
-            "weekday": "Wed",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-24",
-            "day": 24,
-            "weekday": "Thu",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Candle Light Service",
-                "time": "4:30 p.m.",
-                "location": "Sanctuary",
-                "recurring": false
-              },
-              {
-                "title": "No Children's Church",
-                "time": "",
-                "location": "",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2026-12-25",
-            "day": 25,
-            "weekday": "Fri",
-            "in_month": true,
-            "entries": [
-              {
-                "title": "Church Office Closed",
-                "time": "",
-                "location": "",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2026-12-26",
-            "day": 26,
-            "weekday": "Sat",
-            "in_month": true,
-            "entries": []
-          }
-        ],
-        [
-          {
-            "date": "2026-12-27",
-            "day": 27,
-            "weekday": "Sun",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-28",
-            "day": 28,
-            "weekday": "Mon",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-29",
-            "day": 29,
-            "weekday": "Tue",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-30",
-            "day": 30,
-            "weekday": "Wed",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2026-12-31",
-            "day": 31,
-            "weekday": "Thu",
-            "in_month": true,
-            "entries": []
-          },
-          {
-            "date": "2027-01-01",
-            "day": 1,
-            "weekday": "Fri",
-            "in_month": false,
-            "entries": [
-              {
-                "title": "Mens Intensive 4 Registration Opens Online",
-                "time": "",
-                "location": "",
-                "recurring": false
-              }
-            ]
-          },
-          {
-            "date": "2027-01-02",
-            "day": 2,
-            "weekday": "Sat",
-            "in_month": false,
-            "entries": []
-          }
-        ]
-      ],
-      "pdf": "/calendar/print/fpc-calendar-2026-12-e405697c.pdf"
-    },
     {
       "month": "2027-01",
       "label": "January 2027",
@@ -2145,6 +1877,454 @@
         ]
       ],
       "pdf": "/calendar/print/fpc-calendar-2027-02-9aaf0548.pdf"
+    },
+    {
+      "month": "2027-03",
+      "label": "March 2027",
+      "prev_label": "February",
+      "next_label": "April",
+      "weeks": [
+        [
+          {
+            "date": "2027-02-28",
+            "day": 28,
+            "weekday": "Sun",
+            "in_month": false,
+            "entries": [
+              {
+                "title": "Parenting Conference- technology focused",
+                "time": "",
+                "location": "",
+                "recurring": false
+              }
+            ]
+          },
+          {
+            "date": "2027-03-01",
+            "day": 1,
+            "weekday": "Mon",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-02",
+            "day": 2,
+            "weekday": "Tue",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-03",
+            "day": 3,
+            "weekday": "Wed",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Kids Quest",
+                "time": "",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Youth House",
+                "time": "",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-04",
+            "day": 4,
+            "weekday": "Thu",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "Men's Intensive",
+                "time": "6 am",
+                "location": "Refreshments",
+                "recurring": true
+              },
+              {
+                "title": "First Thursday",
+                "time": "12 pm",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-05",
+            "day": 5,
+            "weekday": "Fri",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-06",
+            "day": 6,
+            "weekday": "Sat",
+            "in_month": true,
+            "entries": []
+          }
+        ],
+        [
+          {
+            "date": "2027-03-07",
+            "day": 7,
+            "weekday": "Sun",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "FPC Game Night- Trivia and Mahjong",
+                "time": "4 pm-6 pm",
+                "location": "Fellowship Hall",
+                "recurring": true
+              },
+              {
+                "title": "Trivia & Mahjong",
+                "time": "4 pm-6 pm",
+                "location": "Fellowship Hall",
+                "recurring": true
+              },
+              {
+                "title": "Session Meeting",
+                "time": "5pm",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-08",
+            "day": 8,
+            "weekday": "Mon",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-09",
+            "day": 9,
+            "weekday": "Tue",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-10",
+            "day": 10,
+            "weekday": "Wed",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "Kids Quest",
+                "time": "",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Youth House",
+                "time": "",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-11",
+            "day": 11,
+            "weekday": "Thu",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-12",
+            "day": 12,
+            "weekday": "Fri",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-13",
+            "day": 13,
+            "weekday": "Sat",
+            "in_month": true,
+            "entries": []
+          }
+        ],
+        [
+          {
+            "date": "2027-03-14",
+            "day": 14,
+            "weekday": "Sun",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "Deacons’ Meeting",
+                "time": "8am",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-15",
+            "day": 15,
+            "weekday": "Mon",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-16",
+            "day": 16,
+            "weekday": "Tue",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-17",
+            "day": 17,
+            "weekday": "Wed",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "Kids Quest",
+                "time": "",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Youth House",
+                "time": "",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-18",
+            "day": 18,
+            "weekday": "Thu",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-19",
+            "day": 19,
+            "weekday": "Fri",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-20",
+            "day": 20,
+            "weekday": "Sat",
+            "in_month": true,
+            "entries": []
+          }
+        ],
+        [
+          {
+            "date": "2027-03-21",
+            "day": 21,
+            "weekday": "Sun",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "Sunday Night Fellowship & Potluck Dinner",
+                "time": "5:30 pm",
+                "location": "Fellowship Hall",
+                "recurring": false
+              }
+            ]
+          },
+          {
+            "date": "2027-03-22",
+            "day": 22,
+            "weekday": "Mon",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-23",
+            "day": 23,
+            "weekday": "Tue",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-24",
+            "day": 24,
+            "weekday": "Wed",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Kids Quest",
+                "time": "",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Youth House",
+                "time": "",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-25",
+            "day": 25,
+            "weekday": "Thu",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "(Maundy Thursday)",
+                "time": "",
+                "location": "",
+                "recurring": false
+              }
+            ]
+          },
+          {
+            "date": "2027-03-26",
+            "day": 26,
+            "weekday": "Fri",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-27",
+            "day": 27,
+            "weekday": "Sat",
+            "in_month": true,
+            "entries": []
+          }
+        ],
+        [
+          {
+            "date": "2027-03-28",
+            "day": 28,
+            "weekday": "Sun",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "Easter Sunday (sunrise service and worship)",
+                "time": "",
+                "location": "",
+                "recurring": false
+              },
+              {
+                "title": "Communion",
+                "time": "",
+                "location": "",
+                "recurring": false
+              }
+            ]
+          },
+          {
+            "date": "2027-03-29",
+            "day": 29,
+            "weekday": "Mon",
+            "in_month": true,
+            "entries": []
+          },
+          {
+            "date": "2027-03-30",
+            "day": 30,
+            "weekday": "Tue",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "8 am",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-03-31",
+            "day": 31,
+            "weekday": "Wed",
+            "in_month": true,
+            "entries": [
+              {
+                "title": "WM Bible Study \"What a Royal Mess! 1-2 Kings\"",
+                "time": "6 pm",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Kids Quest",
+                "time": "",
+                "location": "",
+                "recurring": true
+              },
+              {
+                "title": "Youth House",
+                "time": "",
+                "location": "",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-04-01",
+            "day": 1,
+            "weekday": "Thu",
+            "in_month": false,
+            "entries": [
+              {
+                "title": "First Thursday",
+                "time": "12 pm",
+                "location": "Youth House",
+                "recurring": true
+              }
+            ]
+          },
+          {
+            "date": "2027-04-02",
+            "day": 2,
+            "weekday": "Fri",
+            "in_month": false,
+            "entries": []
+          },
+          {
+            "date": "2027-04-03",
+            "day": 3,
+            "weekday": "Sat",
+            "in_month": false,
+            "entries": []
+          }
+        ]
+      ],
+      "pdf": "/calendar/print/fpc-calendar-2027-03-cf6dd878.pdf"
     }
   ]
 }
